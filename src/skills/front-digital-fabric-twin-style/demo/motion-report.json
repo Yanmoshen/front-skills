@@ -1,0 +1,31 @@
+{
+  "source_motion_observed": [
+    "Homepage canvas fabric spheres with a salmon material canvas.",
+    "Central circular ring/brand mark and rotating tagline lines.",
+    "Nav hover opens a large platform mega menu.",
+    "Video/gallery cards use centered circular play overlays."
+  ],
+  "demo_motion_mapping": [
+    {
+      "source_pattern": "canvas fabric material objects",
+      "demo_implementation": "#fiber-canvas procedural woven spheres and #drape-canvas procedural cloth",
+      "verification": "desktop/tablet/mobile screenshots plus timed frame captures"
+    },
+    {
+      "source_pattern": "rotating homepage tagline",
+      "demo_implementation": "setInterval updates #hero-rotator every 1500ms",
+      "verification": "timed screenshots should show different tagline text"
+    },
+    {
+      "source_pattern": "mega menu hover",
+      "demo_implementation": "hover/focus on 3D Textures toggles .mega-menu.is-open",
+      "verification": "Playwright hover capture"
+    }
+  ],
+  "not_implemented_by_design": [
+    "No cursor follower, halo, bubble, or pointer spotlight because source evidence did not show one.",
+    "No copied source media, partner logos, employee photos, or proprietary fabric scans.",
+    "No page-level gradient, grid, bento cards, or dark app shell."
+  ],
+  "reduced_motion": "prefers-reduced-motion freezes canvas animation and shortens transitions."
+}

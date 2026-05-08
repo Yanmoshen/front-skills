@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gradient Fintech Platform Style"
+  short_description: "Fintech platform UI style"
+  default_prompt: "Use $gradient-fintech-platform-style to style this frontend with the generated design language."

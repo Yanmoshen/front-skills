@@ -1,0 +1,129 @@
+{
+  "url": "global skills/front-digital-fabric-twin-style/demo/index.html",
+  "generatedAt": "2026-05-08T06:42:09.032Z",
+  "results": [
+    {
+      "label": "desktop-first",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "scrollY": 0,
+        "scrollHeight": 5095,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "The next generation fabrics",
+      "megaOpen": false
+    },
+    {
+      "label": "desktop-hover-menu",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "scrollY": 0,
+        "scrollHeight": 5095,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "The next generation fabrics",
+      "megaOpen": true
+    },
+    {
+      "label": "desktop-scroll-services",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "scrollY": 1050,
+        "scrollHeight": 5095,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "Digital twins of real materials",
+      "megaOpen": false
+    },
+    {
+      "label": "desktop-scroll-api",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "scrollY": 2600,
+        "scrollHeight": 5095,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "Digital twins of real materials",
+      "megaOpen": false
+    },
+    {
+      "label": "tablet-first",
+      "viewport": {
+        "width": 1024,
+        "height": 768,
+        "scrollY": 0,
+        "scrollHeight": 6740,
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "bodyScrollWidth": 1024
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "The next generation fabrics",
+      "megaOpen": false
+    },
+    {
+      "label": "mobile-first",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "scrollY": 0,
+        "scrollHeight": 7030,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "The next generation fabrics",
+      "megaOpen": false
+    },
+    {
+      "label": "mobile-scroll-content",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "scrollY": 1350,
+        "scrollHeight": 7030,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390
+      },
+      "canvasPixelsSampled": 6400,
+      "horizontalOverflow": false,
+      "visibleBad": [],
+      "heroText": "The next generation fabrics",
+      "megaOpen": false
+    }
+  ],
+  "reducedMetrics": {
+    "reducedMotion": true,
+    "heroText": "The next generation fabrics"
+  }
+}

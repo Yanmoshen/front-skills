@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Athens 26 Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="athens-demo">
+    <section class="hero-board" aria-labelledby="demo-title">
+      <div class="glyph-frieze" aria-hidden="true">
+        <svg class="custom-wordmark" viewBox="0 0 2030 360" role="presentation" focusable="false">
+          <path d="M24 336 L67 28 L128 28 L171 188 L214 28 L276 28 L318 336 L257 336 L236 119 L193 281 L149 281 L106 119 L86 336 Z" />
+          <path d="M335 28 L398 28 L449 145 L501 28 L562 28 L480 202 L474 336 L414 336 L421 202 Z" />
+          <path d="M586 28 L760 28 L752 83 L696 80 L677 336 L616 336 L638 80 L580 83 Z" />
+          <path d="M786 28 L847 28 L830 145 L912 145 L928 28 L989 28 L955 336 L895 336 L908 203 L823 203 L806 336 L746 336 Z" />
+          <path d="M1032 38 L1090 18 L1130 220 L1179 70 L1230 221 L1268 18 L1326 38 L1260 337 L1206 340 L1179 197 L1148 340 L1095 337 Z" />
+          <path d="M56 28 L232 28 L226 82 L116 82 L106 144 L202 144 L197 199 L97 199 L86 282 L206 282 L199 336 L20 336 Z" transform="translate(1288 0)" />
+          <path d="M56 28 L232 28 L226 82 L116 82 L106 144 L202 144 L197 199 L97 199 L86 282 L206 282 L199 336 L20 336 Z" transform="translate(1512 0)" />
+          <path d="M42 28 L104 28 L90 147 L201 28 L274 28 L154 160 L252 336 L181 336 L116 206 L81 244 L70 336 L8 336 Z" transform="translate(1728 0)" />
+          <g class="wordmark-etch">
+            <path d="M88 72 L118 278 M196 72 L224 278" />
+            <path d="M382 66 L445 170 L502 66" />
+            <path d="M622 74 L736 74 M642 114 L696 112" />
+            <path d="M820 68 L804 324 M902 68 L888 324 M825 178 L912 178" />
+            <path d="M1094 72 L1124 278 M1202 72 L1232 278" />
+            <path d="M1370 78 L1490 78 M1360 172 L1458 172 M1348 292 L1472 292" />
+            <path d="M1594 78 L1714 78 M1584 172 L1682 172 M1572 292 L1696 292" />
+            <path d="M1798 66 L1784 324 M1810 205 L1934 72 M1842 205 L1924 324" />
+          </g>
+        </svg>
+      </div>
+      <canvas class="artifact-canvas" id="artifactCanvas" width="520" height="620" aria-hidden="true"></canvas>
+
+      <div class="hero-layout">
+        <article class="facts-card">
+          <h1 id="demo-title">THE FACTS</h1>
+          <dl>
+            <div><dt>D.</dt><dd>May 16 - 19</dd></div>
+            <div><dt>P.</dt><dd>28 travelers</dd></div>
+            <div><dt>H.</dt><dd>Harbor House</dd></div>
+            <div><dt>I.</dt><dd>No work, only wonder</dd></div>
+          </dl>
+        </article>
+
+        <figure class="relief-panel relief-panel--wide" data-relief-panel>
+          <canvas id="heroReliefCanvas" width="1280" height="660" aria-hidden="true"></canvas>
+        </figure>
+      </div>
+    </section>
+
+    <section id="relief-motion" class="scroll-theatre" aria-labelledby="movement-title">
+      <figure class="relief-panel relief-panel--tall" data-relief-panel>
+        <canvas id="leftReliefCanvas" width="820" height="1280" aria-hidden="true"></canvas>
+      </figure>
+
+      <div class="tablet-track">
+        <article class="blue-tablet">
+          <h2 id="movement-title">WELCOME TO A BLUE-STONE FIELD WEEK, WHERE EACH SMALL ROUTE OPENS INTO A QUIET CLASSICAL CLUE.</h2>
+          <p>
+            Gather at the harbor, follow the pale stone marks, and let each stop reveal
+            another bright blue clue.
+          </p>
+          <div class="tablet-lines" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </article>
+      </div>
+
+      <figure class="relief-panel relief-panel--tall" data-relief-panel>
+        <canvas id="rightReliefCanvas" width="820" height="1280" aria-hidden="true"></canvas>
+      </figure>
+    </section>
+
+    <section id="details" class="detail-board" aria-labelledby="details-title">
+      <article class="ledger-card">
+        <h2 id="details-title">DAY II</h2>
+        <div><time>08:30</time><p>Courtyard breakfast, blue route cards, and a ferry briefing.</p></div>
+        <div><time>12:00</time><p>Gallery walk with quiet time for sketching artifacts.</p></div>
+        <div><time>18:30</time><p>Shared table, open stories, and an evening water plan.</p></div>
+      </article>
+
+      <article class="sound-card">
+        <h2>PHRASES</h2>
+        <button type="button"><span></span>I love quiet Fridays</button>
+        <button type="button"><span></span>Meet near the blue vessel</button>
+        <button type="button"><span></span>Track the golden hour</button>
+      </article>
+
+      <article class="faq-card">
+        <h2>FAQS</h2>
+        <button type="button" aria-expanded="false">What should the page feel like?</button>
+        <button type="button" aria-expanded="false">Where does the silver response appear?</button>
+        <button type="button" aria-expanded="false">Can the tablet be reused?</button>
+      </article>
+    </section>
+  </main>
+  <script src="./script.js" defer></script>
+</body>
+</html>

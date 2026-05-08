@@ -1,0 +1,4 @@
+interface:
+  display_name: "Front Athens 26"
+  short_description: "Evidence-backed frontend style folder"
+  default_prompt: "Use $front-athens-26 to style this frontend with the evidence-backed design language."

@@ -1,0 +1,128 @@
+{
+  "iterations": [
+    {
+      "iteration": "manual-user-calibration-before-redo",
+      "score": 8.0,
+      "source": "user reported the previous version was manually brought to approximately 8/10 before redo",
+      "blocking_issues": [
+        "custom cursor/bubble/halo concerns",
+        "hover metallic interpretation uncertain",
+        "blue tablet and scroll stability concerns",
+        "top lettering fidelity concerns"
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-first-rereview-2026-05-07",
+      "score": 8.38,
+      "source": "independent 08-final-arbiter review before second redo",
+      "blocking_issues": [
+        "stale demo screenshot evidence did not match current demo/index.html",
+        "old hover-metallic evidence still said the effect was unsupported or nonexistent",
+        "artifact completeness and evidence consistency were not release-ready"
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-second-redo-review-2026-05-08",
+      "score": 9.32,
+      "source": "independent review after second redo of global skills/front-athens-26",
+      "blocking_issues": [],
+      "fixed": [
+        "No global custom cursor, bubble, halo, or spotlight found.",
+        "Hover metallic absent conclusion is explicitly superseded.",
+        "Fresh demo screenshots match current demo files.",
+        "Desktop sticky blue tablet remains full at scrollY 900, 1350, and 1800."
+      ],
+      "remaining_gap": [
+        "Score is below 9.8 release gate.",
+        "Latest rework delta is 0.94, above the <=0.5 convergence stop rule.",
+        "Source-level wordmark/relief/material richness is still not release-perfect."
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-third-redo-review-2026-05-08",
+      "score": 9.58,
+      "source": "independent review after third redo of global skills/front-athens-26",
+      "blocking_issues": [],
+      "fixed": [
+        "User-recording frame manifest and seven copied frames are now present in evidence/motion.",
+        "Reduced-motion evidence records 0 screenshot-byte difference over 900ms and the independent probe confirmed it.",
+        "First Tab focus shows a 3px blue focus-visible outline and the independent probe confirmed it.",
+        "Demo files, regenerated screenshots, verification.md, and motion-report.json are synchronized with the current implementation.",
+        "No custom mouse bubble, halo, spotlight, cursor follower, decorative grid, stale hover-metallic absence conclusion, blue-tablet overlap, or generic stretched-font title was found."
+      ],
+      "remaining_gap": [
+        "Score is 9.58, below the strict >9.8 release gate.",
+        "The latest delta is 0.26, so convergence is acceptable, but the score threshold is not met.",
+        "The source's custom SOURCE EVENT wordmark, Framer/generated relief depth, and long-scroll theater remain visibly richer than the demo's procedural approximation."
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-fourth-redo-review-2026-05-08",
+      "score": 9.7,
+      "source": "independent review after fourth visual-density redo of global skills/front-athens-26",
+      "blocking_issues": [],
+      "fixed": [
+        "Top wordmark is now an original SVG MYTH WEEK construction with internal etched lines, not stretched font text.",
+        "Hero relief canvas adds mythic creature and additional relief linework.",
+        "Blue tablet top includes shallow arc decoration.",
+        "All demo screenshots and verification-playwright.json were regenerated.",
+        "Independent probe confirmed no custom cursor bubble, halo, spotlight, pointer-following radial effect, horizontal overflow, or sampled overlap.",
+        "Reduced-motion diff remains 0 over 900ms and first Tab focus keeps a 3px blue outline."
+      ],
+      "remaining_gap": [
+        "Score is 9.70, below the strict >9.8 release gate.",
+        "The latest delta is 0.12, so convergence is acceptable, but the score threshold is not met.",
+        "Source SOURCE EVENT lettering, generated relief sculpture, and long-scroll tablet theater remain visibly more refined than the demo.",
+        "Mobile scroll composition shows the new creature as a partial abstract crop before the tablet reveal."
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-fifth-redo-review-2026-05-08",
+      "score": 9.72,
+      "source": "independent review after fifth narrow mobile-crop redo of global skills/front-athens-26",
+      "blocking_issues": [],
+      "fixed": [
+        "drawReliefCreature is now gated to wide hero canvases with width > 900 * dpi.",
+        "Rebuilt mobile-scroll screenshot no longer shows the previous partial abstract creature crop before the blue tablet.",
+        "All demo screenshots and verification-playwright.json were regenerated.",
+        "Independent probe confirmed no custom cursor bubble, halo, spotlight, pointer-following radial effect, horizontal overflow, or sampled overlap.",
+        "Reduced-motion diff remains 0 over 900ms and first Tab focus keeps a 3px blue outline."
+      ],
+      "remaining_gap": [
+        "Score is 9.72, below the strict >9.8 release gate.",
+        "The latest delta is 0.02, so convergence is acceptable and the result is near the practical limit of small corrective redos.",
+        "The remaining minimum gap is high-fidelity visual craft: sharper original wordmark shapes, richer sculptural relief anatomy/material, and more source-like long-scroll tablet theater."
+      ],
+      "decision": "redo"
+    },
+    {
+      "iteration": "08-final-arbiter-sixth-redo-review-2026-05-08",
+      "score": 9.75,
+      "source": "independent review after sixth visual-craft micro redo of global skills/front-athens-26",
+      "blocking_issues": [],
+      "fixed": [
+        "Wordmark now has carved light/dark edge shadows.",
+        "Relief figures now include body grooves and drapery/fold lines.",
+        "All demo screenshots and verification-playwright.json were regenerated.",
+        "Independent probe confirmed errors 0, no custom cursor bubble, halo, spotlight, pointer-following radial effect, horizontal overflow, or sampled overlap.",
+        "Reduced-motion diff remains 0 over 900ms and first Tab focus keeps a 3px blue outline."
+      ],
+      "remaining_gap": [
+        "Score is 9.75, below the strict >9.8 release gate.",
+        "The latest delta is 0.03, so convergence is acceptable.",
+        "Remaining final gap is source-level visual fidelity: irregular wordmark silhouette, generated sculptural relief anatomy/material, and long-scroll tablet theater polish.",
+        "Website may be published only with an explicit QA-not-passed-9.8 label; it should not be treated as release-gate-passed."
+      ],
+      "decision": "redo"
+    }
+  ],
+  "latest_score": 9.75,
+  "latest_full_rework_delta": 0.03,
+  "stop_rule_satisfied": false,
+  "notes": "Sixth redo adds visual craft and no blocking issues remain, but it still fails release because 9.75 is below the required >9.8 gate. The delta from 9.72 is 0.03 and satisfies the convergence limit. This history supersedes any stale 8.32 overwrite based on old sticky crop or stale screenshot evidence."
+}

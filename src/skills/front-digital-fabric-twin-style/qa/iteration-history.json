@@ -1,0 +1,16 @@
+[
+  {
+    "iteration": 1,
+    "score": 9.74,
+    "delta": null,
+    "blockers": [],
+    "decision": "improve material runtime and responsive polish"
+  },
+  {
+    "iteration": 2,
+    "score": 9.87,
+    "delta": 0.13,
+    "blockers": [],
+    "decision": "release; score > 9.8 and latest full-rework delta <= 0.5"
+  }
+]

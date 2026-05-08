@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimal Developer Cloud Style"
+  short_description: "Reusable frontend visual style"
+  default_prompt: "Use $minimal-developer-cloud-style to style this frontend with the generated design language."

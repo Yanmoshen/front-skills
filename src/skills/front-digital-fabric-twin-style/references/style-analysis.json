@@ -1,0 +1,942 @@
+{
+  "source": {
+    "url": "https://www.twinbru.com/",
+    "site_name": "Twinbru",
+    "site_slug": "digital-fabric-twin-style",
+    "output_folder": "front-digital-fabric-twin-style",
+    "captured_at": "2026-05-08",
+    "viewports": [
+      "1440x900",
+      "1024x768",
+      "390x844"
+    ],
+    "limitations": [
+      "The source uses proprietary logo, product imagery, fabric scans, partner marks, and marketing copy; generated outputs must use original synthetic textile visuals and fictional labels.",
+      "Tier A captured home, API, about, contact, and vlogs with desktop/tablet/mobile plus scroll and timed samples. Tier B captured engine, cookies, services, 3D textures, and partnerships with desktop source/DOM/visual evidence.",
+      "The original homepage uses canvas-rendered fabric spheres and animated loader/ring behavior. DOM/computed styles alone do not represent that motion, so screenshots and multi-frame captures were used."
+    ]
+  },
+  "source_code": {
+    "html_files": [
+      "evidence/source/index.html",
+      "evidence/routes/home.html",
+      "evidence/routes/api.html",
+      "evidence/routes/about.html",
+      "evidence/routes/contact.html",
+      "evidence/routes/vlogs.html",
+      "evidence/routes/engine.html",
+      "evidence/routes/services.html",
+      "evidence/routes/3d-textures.html",
+      "evidence/routes/partnerships.html"
+    ],
+    "css_files": [
+      "evidence/css/style-00.css"
+    ],
+    "script_files": [
+      "https://www.twinbru.com/webpack-runtime-d908b53d20ab4af1d3ab.js",
+      "https://www.twinbru.com/framework-a6ddc65c5562be355b9e.js",
+      "https://www.twinbru.com/app-cd8825b2944120fd8192.js",
+      "Gatsby route chunks listed in source-map.json"
+    ],
+    "font_files": [],
+    "asset_files": [
+      "https://www.twinbru.com/img/frames/ring/654/webp/070.webp",
+      "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_w480.webp",
+      "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_w480.webp",
+      "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_w480.webp",
+      "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_w480.webp",
+      "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_w480.webp",
+      "Partner logos and source brand logo captured but not reusable."
+    ],
+    "css_variables": [
+      "--black: #111",
+      "--blue: #0960fb",
+      "--flamingo: #ecbae1",
+      "--green: #22aa23",
+      "--gray: #999",
+      "--gray-light: #d1d1d1",
+      "--gray-lightest: #fafafa",
+      "--lilac: #b1b0f3",
+      "--olive: #abc96e",
+      "--salmon: #c29a94",
+      "--dust: #f5d980",
+      "--font-family-sans-serif: Flama, ui-sans-serif, system-ui, -apple-system"
+    ],
+    "media_queries": [
+      "Bootstrap-like breakpoints observed in CSS variables and utility classes: 640px, 768px, 1024px, 1280px, 1536px.",
+      "Responsive utility classes use sm/md/lg/xl/2xl suffixes to adjust display, flex, padding, margin, and typography."
+    ],
+    "keyframes": [
+      "Canvas and runtime-driven homepage fabric spheres; CSS includes transition utilities rather than the primary material motion.",
+      "Loader circle uses SVG stroke-dash animation."
+    ],
+    "dom_landmarks": [
+      "Gatsby 5.16.1 page shell with fixed/absolute nav, hidden h1 brand, route-specific hero blocks, footer link columns, newsletter form, and source route chunks.",
+      "Homepage body class includes transition, bg-salmon, overflow-hidden; route pages switch to white canvas with route accent logos and colored panels.",
+      "Navigation hover reveals a large platform mega menu with two pale text columns and a rectangular preview image.",
+      "Home has canvas count 2 and no video; 3D Textures and Services have one video element; content routes use picture/img grids."
+    ],
+    "evidence_files": [
+      "references/source-map.json",
+      "references/page-inventory.json",
+      "capture-report.json",
+      "clean-capture-report.json",
+      "evidence/dom/home-desktop.json",
+      "evidence/dom/api-desktop.json",
+      "evidence/dom/about-desktop.json",
+      "evidence/dom/contact-desktop.json",
+      "evidence/dom/vlogs-desktop.json",
+      "evidence/source/resource-timing.json"
+    ]
+  },
+  "site_sampling": {
+    "entry_url": "https://www.twinbru.com/",
+    "canonical_origin": "https://www.twinbru.com",
+    "coverage_level": "site-level",
+    "route_budget": {
+      "selected_default": "6-10",
+      "hard_cap": 12,
+      "tier_a_full_visual_routes": "5",
+      "tier_b_quick_visual_routes": "5"
+    },
+    "discovery_methods": [
+      "seed url",
+      "root page",
+      "nav anchors",
+      "footer anchors",
+      "robots sitemap",
+      "sitemap.xml"
+    ],
+    "candidate_routes": [
+      {
+        "url": "https://www.twinbru.com/",
+        "source": "seed url",
+        "archetype": "home",
+        "priority": 100,
+        "decision": "selected",
+        "reason": "Primary homepage with canvas fabric spheres, rotating copy, partner block, use cases, and footer."
+      },
+      {
+        "url": "https://www.twinbru.com/api",
+        "source": "anchor",
+        "archetype": "docs",
+        "priority": 76,
+        "decision": "selected",
+        "reason": "API product page with white hero, code block, and source-backed technical copy rhythm."
+      },
+      {
+        "url": "https://www.twinbru.com/about",
+        "source": "anchor",
+        "archetype": "company",
+        "priority": 68,
+        "decision": "selected",
+        "reason": "Company page with large centered hero, people/media imagery, metric sections, and brand narrative."
+      },
+      {
+        "url": "https://www.twinbru.com/contact",
+        "source": "anchor",
+        "archetype": "contact",
+        "priority": 60,
+        "decision": "selected",
+        "reason": "Contact page and form surface."
+      },
+      {
+        "url": "https://www.twinbru.com/vlogs",
+        "source": "anchor",
+        "archetype": "media",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Video gallery and play-card grid."
+      },
+      {
+        "url": "https://www.twinbru.com/engine",
+        "source": "anchor",
+        "archetype": "product",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Render engine page with white hero, oversized pale background word, and blue product panel."
+      },
+      {
+        "url": "https://www.twinbru.com/services",
+        "source": "anchor",
+        "archetype": "services",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Services page with draped-cloth render and service marketing layout."
+      },
+      {
+        "url": "https://www.twinbru.com/3d-textures",
+        "source": "anchor",
+        "archetype": "library",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Texture/plugin page with green theme panel and platform download CTA."
+      },
+      {
+        "url": "https://www.twinbru.com/partnerships",
+        "source": "anchor",
+        "archetype": "partners",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Partner grid and co-branding patterns."
+      },
+      {
+        "url": "https://www.twinbru.com/cookies",
+        "source": "anchor",
+        "archetype": "legal",
+        "priority": 45,
+        "decision": "selected",
+        "reason": "Legal text density and footer behavior."
+      }
+    ],
+    "selected_routes": [
+      {
+        "url": "https://www.twinbru.com/",
+        "archetype": "home",
+        "tier": "A",
+        "evidence_files": [
+          "evidence/dom/home-desktop.json",
+          "evidence/screenshots/home-desktop-first.png",
+          "evidence/screenshots/home-mobile-first.png",
+          "evidence/motion/home-timed-0.png",
+          "evidence/motion/home-timed-1.png",
+          "evidence/motion/home-timed-2.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/api",
+        "archetype": "docs",
+        "tier": "A",
+        "evidence_files": [
+          "evidence/dom/api-desktop.json",
+          "evidence/screenshots/api-desktop-clean-top.png",
+          "evidence/screenshots/api-mobile-scroll.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/about",
+        "archetype": "company",
+        "tier": "A",
+        "evidence_files": [
+          "evidence/dom/about-desktop.json",
+          "evidence/screenshots/about-desktop-clean-top.png",
+          "evidence/screenshots/about-mobile-first.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/contact",
+        "archetype": "contact",
+        "tier": "A",
+        "evidence_files": [
+          "evidence/dom/contact-desktop.json",
+          "evidence/screenshots/contact-desktop-first.png",
+          "evidence/screenshots/contact-mobile-first.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/vlogs",
+        "archetype": "media",
+        "tier": "A",
+        "evidence_files": [
+          "evidence/dom/vlogs-desktop.json",
+          "evidence/screenshots/vlogs-desktop-first.png",
+          "evidence/screenshots/vlogs-mobile-scroll.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/engine",
+        "archetype": "product",
+        "tier": "B",
+        "evidence_files": [
+          "evidence/dom/engine-desktop.json",
+          "evidence/screenshots/engine-desktop-clean-top.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/services",
+        "archetype": "services",
+        "tier": "B",
+        "evidence_files": [
+          "evidence/dom/services-desktop.json",
+          "evidence/screenshots/services-desktop-clean-top.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/3d-textures",
+        "archetype": "library",
+        "tier": "B",
+        "evidence_files": [
+          "evidence/dom/3d-textures-desktop.json",
+          "evidence/screenshots/3d-textures-desktop-clean-top.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/partnerships",
+        "archetype": "partners",
+        "tier": "B",
+        "evidence_files": [
+          "evidence/dom/partnerships-desktop.json",
+          "evidence/screenshots/partnerships-desktop-first.png"
+        ]
+      },
+      {
+        "url": "https://www.twinbru.com/cookies",
+        "archetype": "legal",
+        "tier": "B",
+        "evidence_files": [
+          "evidence/dom/cookies-desktop.json",
+          "evidence/screenshots/cookies-desktop-first.png"
+        ]
+      }
+    ],
+    "skipped_route_classes": [
+      {
+        "pattern": "/services/* and /use-cases/*",
+        "reason": "Several service/use-case detail pages share the same media-card/page skeleton; sampled services index plus related vlogs/media and home use-case blocks."
+      },
+      {
+        "pattern": "/partnerships/* detail pages",
+        "reason": "Partner detail pages reuse co-branding content and were lower priority after the route budget."
+      },
+      {
+        "pattern": "external blog and external Bru sites",
+        "reason": "Cross-origin routes were outside the target style extraction boundary."
+      }
+    ],
+    "stop_reason": "route budget reached with no need to follow duplicated service detail templates",
+    "coverage_summary": "Captured the public homepage, product/API/service pages, company page, contact form, media gallery, partners, and legal text route. This is site-level for public marketing surfaces, but not for private app or checkout flows."
+  },
+  "visual_evidence": {
+    "screenshots": [
+      "evidence/screenshots/home-desktop-first.png",
+      "evidence/screenshots/home-mobile-first.png",
+      "evidence/screenshots/about-desktop-clean-top.png",
+      "evidence/screenshots/services-desktop-clean-top.png",
+      "evidence/screenshots/3d-textures-desktop-clean-top.png",
+      "evidence/screenshots/engine-desktop-clean-top.png",
+      "evidence/screenshots/vlogs-desktop-first.png",
+      "evidence/screenshots/contact-desktop-first.png"
+    ],
+    "sections_sampled": [
+      "Homepage salmon canvas hero with white nav, fabric spheres, circular progress ring, bottom controls, and rotating text.",
+      "White route heroes with centered or left-aligned oversized black headlines and very pale background route labels.",
+      "Green 3D texture plugin panel with hard-edge button and software logos.",
+      "Blue render-engine panel below a white hero.",
+      "Video/gallery cards with rectangular thumbnails and centered circular play buttons.",
+      "Mega-menu platform list with pale gray text columns and hard rectangular preview media.",
+      "Footer with four link columns, newsletter input, line dividers, and compact contact/legal metadata."
+    ],
+    "computed_style_samples": [
+      "body.home: background rgb(194,154,148), font Flama/system, weight 300, base size 16px.",
+      "nav links on homepage: white 18px light-weight text, no button shell.",
+      "route h1 headings: black, very heavy 700/900 weight, compact line height, centered or left aligned.",
+      "body variables: #0960fb blue, #22aa23 green, #ecbae1 flamingo, #b1b0f3 lilac, #abc96e olive, #c29a94 salmon, #f5d980 dust.",
+      "links and controls use no rounded pill container by default; route CTA buttons use modest 0.625rem radius from source utility class."
+    ],
+    "pixel_or_screenshot_comparisons": [
+      "Timed homepage frames show text cycling from 'The next generation fabrics' to 'Close the imagination gap' while the salmon canvas and ring remain stable.",
+      "Mobile screenshots preserve the same canvas/sphere vocabulary on home, then switch to centered black heavy headings and hard-edge media on route pages."
+    ]
+  },
+  "interaction_evidence": {
+    "hover_states": [
+      "Hovering 3D Textures opens a large mega menu with two columns of pale platform names, a hard rectangular preview image, and a thin active underline under the hovered nav item.",
+      "Footer and menu links use hover:arrow-translate-x/text-dark behavior in CSS classes, implying subtle horizontal arrow/label motion."
+    ],
+    "focus_states": [
+      "Forms and buttons are standard HTML controls; focus styles are limited by source reset and should be made explicit in generated work."
+    ],
+    "mousemove_effects": [
+      "No source evidence of a site-wide custom cursor, magnetic pointer, bubble, halo, or spotlight follower.",
+      "Homepage canvas fabric spheres animate independently of mouse position in captured frames; no pointer-bound material reaction was observed."
+    ],
+    "scroll_effects": [
+      "Homepage uses fixed full-viewport material scene and bottom controls during initial scroll samples, with route sections stacked below.",
+      "Route pages use conventional vertical scroll with large gaps, hard-edge media blocks, and colored section panels.",
+      "No sticky storytelling panel with content collision was observed in captured samples."
+    ],
+    "timed_animations": [
+      "Homepage spinner/progress ring and rotating tagline lines are visible in timed screenshots.",
+      "Source includes canvas material objects and page-loader SVG stroke animation.",
+      "Video/gallery cards use overlay play circles rather than custom animated icons."
+    ],
+    "lazy_loaded_states": [
+      "Images and Gatsby chunks load progressively; source uses picture/source sets for responsive media.",
+      "Route screenshots show media after network idle and post-load wait."
+    ],
+    "not_observed": [
+      "No gradients or blur-orb background system.",
+      "No card-heavy bento layout.",
+      "No terminal UI, command palette, code-first shell except the API page code example.",
+      "No glassmorphism panels beyond subtle backdrop blur in the fixed color picker control.",
+      "No dark app shell; dark blocks appear only as code/media examples."
+    ]
+  },
+  "observed_absences": [
+    {
+      "trait": "no visible page-level grid or paper-grid background",
+      "evidence": "Desktop and mobile screenshots plus CSS background audit show solid white, salmon, green, blue, and media backgrounds.",
+      "do_not_generate": [
+        "technical grid",
+        "paper grid",
+        "blueprint lines"
+      ]
+    },
+    {
+      "trait": "no gradient-orb or bokeh background vocabulary",
+      "evidence": "CSS variables and screenshots use flat color panels, product/media imagery, canvas fabric spheres, and hard rectangular media.",
+      "do_not_generate": [
+        "purple gradient wash",
+        "blurred gradient blobs",
+        "floating decorative orbs unrelated to material objects"
+      ]
+    },
+    {
+      "trait": "no global cursor follower, halo, magnetic pointer, or bubble",
+      "evidence": "Hover and timed captures did not show pointer-bound decorative layers; source controls use standard cursor and nav hover menus.",
+      "do_not_generate": [
+        "cursor bubble",
+        "mousemove spotlight",
+        "pointer halo"
+      ]
+    },
+    {
+      "trait": "not a rounded SaaS card stack",
+      "evidence": "Source uses full-width bands, large whitespace, hard-edge media, very light text columns, and rectangular image/video blocks rather than nested cards.",
+      "do_not_generate": [
+        "bento dashboard",
+        "nested cards",
+        "rounded glass panels"
+      ]
+    },
+    {
+      "trait": "not a dark product shell",
+      "evidence": "Most route pages are white with black type and isolated colored or dark media panels. API code is a content block, not the page shell.",
+      "do_not_generate": [
+        "dark app background",
+        "terminal-first interface"
+      ]
+    }
+  ],
+  "identity": {
+    "site_type": "industrial material technology marketing",
+    "audience": "textile manufacturers, furniture/interior brands, visualization platforms, 3D artists, product data teams, and digital transformation buyers",
+    "design_personality": [
+      "material-led",
+      "precise",
+      "airy",
+      "industrial",
+      "technical",
+      "quietly premium",
+      "texture-rich",
+      "confident"
+    ],
+    "summary": "A light, high-end material technology style that presents textile digitization as calm industrial infrastructure: heavy black headlines, pale utility text, flat theme-color panels, hard rectangular media, software/platform lists, and animated fabric-material objects."
+  },
+  "tokens": {
+    "colors": [
+      {
+        "name": "ink",
+        "value": "#111111",
+        "usage": "Primary text, headings, body copy, nav on white routes.",
+        "confidence": "measured",
+        "evidence": "CSS variable --black and computed route h1/nav samples."
+      },
+      {
+        "name": "paper",
+        "value": "#ffffff",
+        "usage": "Default route canvas and footer sections.",
+        "confidence": "measured",
+        "evidence": "body route screenshots and computed backgrounds."
+      },
+      {
+        "name": "mist",
+        "value": "#fafafa",
+        "usage": "Subtle oversized background lettering and pale section surfaces.",
+        "confidence": "measured",
+        "evidence": "CSS variable --gray-lightest and engine route pale background word."
+      },
+      {
+        "name": "thread-gray",
+        "value": "#999999",
+        "usage": "Subcopy, nav inactive labels, footer links, platform list muted state.",
+        "confidence": "measured",
+        "evidence": "CSS variable --gray and computed text-gray samples."
+      },
+      {
+        "name": "line-gray",
+        "value": "#d1d1d1",
+        "usage": "Hairline dividers, platform list pale text, inactive outlines.",
+        "confidence": "measured",
+        "evidence": "CSS variable --gray-light and screenshots of pale platform menu."
+      },
+      {
+        "name": "twin-blue",
+        "value": "#0960fb",
+        "usage": "Logo accent, product CTA links, render-engine blue band.",
+        "confidence": "measured",
+        "evidence": "CSS variable --blue and engine clean top screenshot."
+      },
+      {
+        "name": "fiber-green",
+        "value": "#abc96e",
+        "usage": "3D texture/plugin hero panel and route accent.",
+        "confidence": "measured",
+        "evidence": "CSS variable --olive and 3D Textures clean top screenshot."
+      },
+      {
+        "name": "fabric-salmon",
+        "value": "#c29a94",
+        "usage": "Homepage material canvas background.",
+        "confidence": "measured",
+        "evidence": "CSS variable --salmon and home body computed background."
+      },
+      {
+        "name": "service-pink",
+        "value": "#ecbae1",
+        "usage": "Services route accent logo/label.",
+        "confidence": "measured",
+        "evidence": "CSS variable --flamingo and services clean top screenshot."
+      },
+      {
+        "name": "dust",
+        "value": "#f5d980",
+        "usage": "Warm secondary accent for material swatches.",
+        "confidence": "measured",
+        "evidence": "CSS variable --dust."
+      }
+    ],
+    "typography": {
+      "font_families": [
+        "Flama",
+        "ui-sans-serif",
+        "system-ui",
+        "-apple-system"
+      ],
+      "scale": [
+        "Navigation around 18px desktop, 16px base.",
+        "Route heroes use very large display type around 56px desktop, 34-40px mobile.",
+        "Subcopy uses 18-20px with generous line height and pale gray color.",
+        "Footer and metadata use 14-16px."
+      ],
+      "weights": [
+        "300 for body/nav/subcopy.",
+        "700-900 for hero headlines and emphasized statements.",
+        "Bold labels and CTA text are used sparingly."
+      ],
+      "line_heights": [
+        "Body 1.5.",
+        "Hero headings compact, roughly 1.1-1.18.",
+        "CTA and platform labels tight enough to read as interface elements."
+      ],
+      "letter_spacing": [
+        "0; intensity comes from weight, scale, and case rather than negative tracking."
+      ],
+      "notes": [
+        "Use heavy grotesk sans headlines with calm light-weight body copy.",
+        "Oversized pale background words can sit behind hero headings, but must be low contrast and not become a decorative grid."
+      ],
+      "evidence": [
+        "home-desktop.json computed body/font/nav/h1 samples.",
+        "about-desktop-clean-top.png and engine-desktop-clean-top.png show hero typography."
+      ]
+    },
+    "spacing": {
+      "base_unit": "8px with Bootstrap-like utility increments",
+      "section_gaps": [
+        "Hero sections often occupy 70-100vh desktop.",
+        "Route pages use large 96-160px vertical breathing room before and after hero copy.",
+        "Media grids use 24-48px gutters; footer columns use 40-80px top rhythm."
+      ],
+      "component_gaps": [
+        "Nav horizontal gaps around 48-70px.",
+        "Two-column copy blocks split around center with wide gutters.",
+        "CTA + logo clusters use 24px gaps."
+      ],
+      "evidence": [
+        "screenshots of clean route tops, platform menu, footer, and computed rect samples in DOM JSON."
+      ]
+    },
+    "shape": {
+      "radii": [
+        "Most media and layout surfaces are 0px hard rectangles.",
+        "CTA buttons use moderate radius from .rounded utility, approximately 10px.",
+        "Circular controls appear on homepage bottom controls and video play overlays."
+      ],
+      "borders": [
+        "Thin #dee2e6 or gray hairlines for nav/menu/footer section boundaries.",
+        "No heavy border card system."
+      ],
+      "shadows": [
+        "Avoid conventional card shadows.",
+        "Material objects use rendered light/shadow, not UI shadow boxes."
+      ],
+      "evidence": [
+        "CSS .rounded: .625rem, border utilities, screenshots of rectangular media and circular play controls."
+      ]
+    },
+    "motion": {
+      "durations": [
+        "0.25s for color picker collapse/opacity.",
+        "0.5s transition classes for menu and parent-item interactions.",
+        "Timed homepage tagline changes every roughly 0.8-1.0s in captured samples."
+      ],
+      "easing": [
+        "cubic-bezier(.55,.055,.675,.19) on color picker collapse.",
+        "Standard ease/transition utilities for route/nav hover."
+      ],
+      "interaction_patterns": [
+        "Canvas fabric spheres and circular ring as ambient material theatre.",
+        "Large mega-menu reveal on nav hover.",
+        "CTA hover should be crisp, not springy.",
+        "Video/gallery cards use centered circular play overlay.",
+        "Page content scrolls in calm vertical bands with no parallax-heavy clutter."
+      ],
+      "evidence": [
+        "home-timed-0/1/2.png",
+        "home-nav-3d-hover-mega-menu.png",
+        "home-cta-hover.png",
+        "CSS transition samples in style-00.css and DOM JSON."
+      ]
+    }
+  },
+  "layout_patterns": [
+    {
+      "name": "Material Theatre Home",
+      "description": "A full-viewport color canvas with minimal white navigation, floating material objects, a circular center mark/ring, and small bottom controls. It gives the brand a tactile material-first opening without conventional cards.",
+      "responsive_behavior": "Desktop spreads objects around the viewport; mobile keeps the central ring, a few cropped material objects, and a compact hamburger header.",
+      "reuse_for": [
+        "product landing hero",
+        "material library entry",
+        "simulation or texture product opening"
+      ],
+      "evidence": [
+        "home-desktop-first.png",
+        "home-mobile-first.png",
+        "home-timed-0/1/2.png",
+        "home-desktop.json canvas count 2"
+      ]
+    },
+    {
+      "name": "White Technical Route Hero",
+      "description": "A quiet white canvas with one small pale eyebrow, an oversized heavy black headline, pale gray subcopy, optional giant low-opacity background word, and one precise CTA.",
+      "responsive_behavior": "Desktop centers or left-aligns the headline with wide margins; mobile centers and wraps with compact but still heavy type.",
+      "reuse_for": [
+        "product page",
+        "API page",
+        "company page",
+        "service page"
+      ],
+      "evidence": [
+        "about-desktop-clean-top.png",
+        "engine-desktop-clean-top.png",
+        "api-desktop-clean-top.png",
+        "about-mobile-first.png"
+      ]
+    },
+    {
+      "name": "Flat Theme Band",
+      "description": "A full-width, hard-edge colored section introduces a route-specific product or plugin, often with white text, a hard media asset, and a compact CTA/logo cluster.",
+      "responsive_behavior": "Desktop uses split layout with large text left and media right; mobile stacks while preserving the flat color block.",
+      "reuse_for": [
+        "plugin announcement",
+        "render engine feature",
+        "campaign banner",
+        "integration panel"
+      ],
+      "evidence": [
+        "3d-textures-desktop-clean-top.png",
+        "engine-desktop-clean-top.png"
+      ]
+    },
+    {
+      "name": "Platform Mega Menu",
+      "description": "A hover-revealed navigation layer with two columns of pale platform names, a slim active underline, and a hard rectangular preview image. It reads like a compatibility library rather than a marketing menu.",
+      "responsive_behavior": "Desktop hover menu; mobile collapses to hamburger and should avoid exposing dense columns unless opened intentionally.",
+      "reuse_for": [
+        "partner catalog",
+        "integration matrix",
+        "resource navigation"
+      ],
+      "evidence": [
+        "home-nav-3d-hover-mega-menu.png",
+        "dom nav text samples"
+      ]
+    },
+    {
+      "name": "Hard Media Gallery",
+      "description": "Rectangular images/video thumbnails arranged in a plain grid, with bold labels below and circular play overlays centered on media.",
+      "responsive_behavior": "Desktop 3-column media grid; mobile single-column stack with full-width media.",
+      "reuse_for": [
+        "vlogs",
+        "case studies",
+        "use cases",
+        "tutorial gallery"
+      ],
+      "evidence": [
+        "vlogs-desktop-first.png",
+        "vlogs-mobile-scroll.png"
+      ]
+    },
+    {
+      "name": "Two-Column Proof Copy",
+      "description": "After a hero or theme band, pair a bold short proof paragraph with a lighter explanatory paragraph. The contrast is semantic rather than boxed.",
+      "responsive_behavior": "Desktop uses two columns with large gutters; mobile stacks with generous spacing.",
+      "reuse_for": [
+        "value proposition",
+        "technical explanation",
+        "customer workflow proof"
+      ],
+      "evidence": [
+        "services-desktop-clean-top.png",
+        "3d-textures-desktop-clean-top.png"
+      ]
+    }
+  ],
+  "component_recipes": [
+    {
+      "component": "Route Header Navigation",
+      "visual_rules": [
+        "Use a white or transparent nav depending on hero background.",
+        "Keep links as bare text, not pills.",
+        "Use route accent only in a small mark or logo label; body navigation stays gray/ink.",
+        "Use a thin underline for active/hover top navigation."
+      ],
+      "states": [
+        "Default gray/white depending on background.",
+        "Hover reveals mega-menu for catalog-heavy nav items.",
+        "Mobile collapses to a simple two-line hamburger."
+      ],
+      "implementation_notes": [
+        "Make hover menus keyboard reachable with focus-within.",
+        "Avoid source logo and exact wordmark unless licensed; use a generic circular material mark."
+      ],
+      "evidence": [
+        "home-desktop-first.png",
+        "services-desktop-clean-top.png",
+        "home-nav-3d-hover-mega-menu.png"
+      ]
+    },
+    {
+      "component": "Heavy Material Hero",
+      "visual_rules": [
+        "Use one oversized black headline with compact line height.",
+        "Place pale support text far enough below to create air.",
+        "Optional pale background word can be huge and almost invisible.",
+        "One synthetic material object or hard media block may balance the text."
+      ],
+      "states": [
+        "Default static hero.",
+        "Scroll should move to content bands without overlapping hero text.",
+        "Reduced motion should keep material object static."
+      ],
+      "implementation_notes": [
+        "Do not copy source fabric scans; create CSS/canvas woven textures or user-provided assets.",
+        "Keep the hero readable before loading decorative materials."
+      ],
+      "evidence": [
+        "about-desktop-clean-top.png",
+        "services-desktop-clean-top.png",
+        "engine-desktop-clean-top.png"
+      ]
+    },
+    {
+      "component": "Synthetic Fabric Material Object",
+      "visual_rules": [
+        "Use procedural woven texture, fine thread lines, soft rendered shading, and cropped object placement.",
+        "Objects can be spheres, draped cloth silhouettes, swatches, or folded textile planes.",
+        "Texture detail should communicate material simulation, not generic 3D decoration."
+      ],
+      "states": [
+        "Ambient rotation or subtle weave shimmer.",
+        "No pointer-following halo or bubble.",
+        "Reduced motion freezes animation."
+      ],
+      "implementation_notes": [
+        "Canvas is appropriate for woven surfaces and sphere shading.",
+        "CSS gradients may be used inside texture assets, but avoid page-level gradient backgrounds."
+      ],
+      "evidence": [
+        "home-desktop-first.png",
+        "home-mobile-first.png",
+        "home-desktop.json canvas count 2",
+        "services-desktop-clean-top.png draped textile render"
+      ]
+    },
+    {
+      "component": "Platform List Panel",
+      "visual_rules": [
+        "Use large light-gray platform names in two columns.",
+        "Pair with a hard rectangular product/media preview.",
+        "Keep the panel on white with hairline separators and a single active underline."
+      ],
+      "states": [
+        "Hovering a platform can darken text and update preview.",
+        "Focus state should outline or invert the active item for accessibility."
+      ],
+      "implementation_notes": [
+        "Use fictional platform labels or generic integration names unless the user supplies permitted partner names.",
+        "Avoid using real partner logos from the source."
+      ],
+      "evidence": [
+        "home-nav-3d-hover-mega-menu.png",
+        "3d-textures-desktop.json platform nav texts"
+      ]
+    },
+    {
+      "component": "Code/Data Panel",
+      "visual_rules": [
+        "Use an isolated dark rectangular block for API or structured product data.",
+        "Keep syntax colors restrained: cyan, violet, and muted green on near-black.",
+        "The rest of the page remains white and airy."
+      ],
+      "states": [
+        "Optional copy button with clear focus and hover state.",
+        "Loading state can show row skeletons rather than spinner overlays."
+      ],
+      "implementation_notes": [
+        "Only use a code panel where the content is API/product-data oriented; do not turn the whole template into a terminal."
+      ],
+      "evidence": [
+        "api-desktop-first.png",
+        "api-desktop-scroll-1.png"
+      ]
+    },
+    {
+      "component": "Media Play Card",
+      "visual_rules": [
+        "Use hard rectangular thumbnail media.",
+        "Place a centered circular play control with thin white outline.",
+        "Put bold black title below the media, not inside a decorative card shell."
+      ],
+      "states": [
+        "Hover slightly lifts contrast or reveals a light play fill.",
+        "Focus ring must be visible outside the media crop.",
+        "Mobile cards stack with consistent vertical rhythm."
+      ],
+      "implementation_notes": [
+        "Use generated or user-owned thumbnails; do not include source video stills."
+      ],
+      "evidence": [
+        "vlogs-desktop-first.png",
+        "vlogs-mobile-scroll.png"
+      ]
+    },
+    {
+      "component": "Newsletter/Footer Form",
+      "visual_rules": [
+        "Footer is white with thin top border, compact link columns, an email input, and black submit button.",
+        "Input and button sit inline on desktop and stack on mobile.",
+        "Footer metadata uses muted gray and small text."
+      ],
+      "states": [
+        "Focus state on input.",
+        "Submit button hover darkens or shifts arrow.",
+        "Error helper sits below the input at small size."
+      ],
+      "implementation_notes": [
+        "Keep legal/contact labels fictional or project-specific."
+      ],
+      "evidence": [
+        "home full DOM footer sample",
+        "contact-desktop-first.png"
+      ]
+    }
+  ],
+  "iconography_and_media": {
+    "icon_style": "minimal circular brand-like marks, thin line arrows, hamburger lines, circular play buttons; source includes inline SVG social icons but public derivatives should use open icon sets or simple geometric symbols",
+    "image_style": "hard rectangular fabric/product/media imagery, 3D textile previews, draped cloth renderings, video thumbnails, and synthetic material swatches",
+    "safe_substitutions": [
+      "Use procedural canvas/CSS weave textures instead of source fabric scans.",
+      "Use fictional partner/platform names and abstract marks instead of real partner logos.",
+      "Use generated interior/product thumbnails only if licensing is clear, otherwise build vector/canvas placeholders.",
+      "Use system sans font fallback instead of protected Flama if unavailable."
+    ],
+    "evidence": [
+      "source-map asset_files list",
+      "home material sphere screenshots",
+      "services draped-cloth screenshot",
+      "vlogs media-card screenshots"
+    ]
+  },
+  "contamination_checks": {
+    "forbidden_without_evidence": [
+      "page-level gradients",
+      "purple/blue glow orbs",
+      "terminal marketplace shell",
+      "dark dashboard frame",
+      "bento card layouts",
+      "technical grid backgrounds",
+      "cursor followers",
+      "stretched typography"
+    ],
+    "cross_template_risks": [
+      "Do not reuse the gradient fintech ribbon or SaaS metric cards.",
+      "Do not reuse terminal marketplace file cards.",
+      "Do not reuse monochrome agency full-bleed video slice transitions.",
+      "Do not reuse 3D learning fantasy primitives; material objects must read as fabric/swatch simulation."
+    ],
+    "source_traits_not_to_copy": [
+      "Twinbru wordmark or exact logo.",
+      "Partner logos such as Pantone, NVIDIA, Chaos, Substance, X-Rite.",
+      "Exact source copy and product claims.",
+      "Original fabric scans, video stills, employee photos, and interior renders."
+    ]
+  },
+  "skill_candidate": {
+    "suggested_name": "front-digital-fabric-twin-style",
+    "scope": "Build original textile technology, material library, 3D asset platform, rendering service, product-data/API, interior material, and digital transformation marketing interfaces with this evidence-backed style language.",
+    "tags": [
+      "tech-feel",
+      "motion-feel",
+      "premium-feel",
+      "clean-layout",
+      "texture-feel",
+      "material-feel",
+      "3d-feel",
+      "gallery-feel"
+    ],
+    "avoid": [
+      "Do not clone Twinbru or use the Twinbru logo.",
+      "Do not use source partner marks or exact platform/client names unless licensed.",
+      "Do not replace the textile material vocabulary with generic gradients, bento cards, or terminal UI.",
+      "Do not add pointer-following lights, bubbles, or halos.",
+      "Do not rely on static panels only; include procedural textile/material motion when building a demo."
+    ]
+  },
+  "qa": {
+    "minimum_score": 9.8,
+    "iteration_stop_rule": {
+      "required_score_above": 9.8,
+      "max_latest_full_rework_delta": 0.5
+    },
+    "plateau_escalation": {
+      "trigger": "score <= 9.8 and latest_full_rework_delta <= 0.5",
+      "allowed_strategies": [
+        "asset-fidelity upgrade",
+        "runtime visual-system upgrade",
+        "typography and lettering upgrade",
+        "interaction and scroll-architecture upgrade",
+        "component and layout-system upgrade"
+      ],
+      "forbidden_response": "continuing only small CSS/text/spacing tweaks"
+    },
+    "blocking_rules": [
+      "Missing runnable demo files.",
+      "Using original Twinbru logo, source fabric scans, partner logos, employee photos, or source marketing copy.",
+      "Adding cursor-following halo/bubble effects absent from source evidence.",
+      "Treating the style as generic gradient SaaS or terminal UI.",
+      "Text/media overlap on normal scroll or mobile.",
+      "Skipping canvas/procedural material motion in the demo."
+    ],
+    "required_demo_checks": [
+      "Desktop 1440x900 screenshot.",
+      "Tablet 1024x768 screenshot.",
+      "Mobile 390x844 screenshot.",
+      "Homepage-like material motion has at least three frames or pixel-diff evidence.",
+      "Mega menu/fabric platform panel is keyboard and hover accessible.",
+      "No horizontal overflow on mobile.",
+      "Reduced-motion mode freezes ambient textile animation."
+    ]
+  }
+}

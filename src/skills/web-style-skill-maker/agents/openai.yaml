@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Style Skill Maker"
+  short_description: "Analyze websites into reusable style skills"
+  default_prompt: "Use $web-style-skill-maker to analyze a website URL and create a reusable frontend style skill from its visual design language."

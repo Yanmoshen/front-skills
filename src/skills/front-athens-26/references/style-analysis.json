@@ -1,0 +1,605 @@
+{
+  "source": {
+    "url": "https://week.wild.plus/athens-26",
+    "site_name": "SOURCE EVENT Athens 2026",
+    "site_slug": "athens-26",
+    "output_folder": "front-athens-26",
+    "captured_at": "2026-05-07",
+    "viewports": [
+      "1440x900",
+      "1024x768",
+      "390x844"
+    ],
+    "limitations": [
+      "The source is a Framer-built event microsite with inline generated CSS and generated illustration/canvas assets.",
+      "The generated skill must describe reusable visual language and must not copy the SOURCE EVENT name, attendee data, hotel details, exact itinerary, original illustrations, or source assets.",
+      "User-provided recording is first-class evidence: relief figures show local silver/metallic change under the cursor, while no site-owned global cursor follower, bubble, halo, or spotlight is visible."
+    ]
+  },
+  "source_code": {
+    "html_files": [
+      "evidence/source/index.html",
+      "evidence/source/athens-26.html",
+      "evidence/dom/hydrated-html.html"
+    ],
+    "css_files": [
+      "evidence/css/stylesheet-audit.json",
+      "evidence/css/inline-style-*.css"
+    ],
+    "script_files": [
+      "evidence/source/source-manifest.json",
+      "evidence/source/bundles/*.mjs",
+      "evidence/source/bundles/*.map"
+    ],
+    "font_files": [
+      "IBM Plex Mono 300/500/700",
+      "Albert Sans 500/700",
+      "Albertus Nova Light 300",
+      "Albertus Nova Regular 400",
+      "ABC Stefan Bubble Tight 700",
+      "ABC Stefan Simple 400",
+      "Inter 400/700"
+    ],
+    "asset_files": [
+      "Framer generated canvas/WebGL and image assets for vase, relief figures, tablets, columns, medallions, and page panels"
+    ],
+    "css_variables": [
+      "--token-768673a6-35c5-4023-a00a-09af54ff8999: #cbcbcb",
+      "--token-8a218727-596f-44a7-a4aa-95cd6fd20d4e: #e8e8e8",
+      "--token-e2285b7a-204d-4e1f-a311-75ebc1491253: #0755bb",
+      "--token-ef9047f8-3e33-429f-a405-a6db251c1fac: #dcdbd5",
+      "--token-0ae030bf-f269-48cc-9cbe-e6bd1a5c39f9: #0755bb52",
+      "--token-f288f7c9-86b9-4c28-bbd1-e9dbf1d8830c: #fff",
+      "--token-fcaa8159-e916-4a75-a70a-fe5feafa9820: #054496"
+    ],
+    "media_queries": [
+      "(min-width: 1800px)",
+      "(min-width: 1400px) and (max-width: 1799.98px)",
+      "(min-width: 810px) and (max-width: 1399.98px)",
+      "(max-width: 809.98px)"
+    ],
+    "keyframes": [
+      "shake-override",
+      "wobble-override",
+      "bounce-override",
+      "__framer-loading-spin",
+      "pulse-*",
+      "pulse-*-icon"
+    ],
+    "dom_landmarks": [
+      "Root page container is a CSS grid with 3 equal columns on desktop and repeated min-content rows.",
+      "Desktop first viewport is a full-width warm-stone panel with oversized custom blue brand lettering and a central white amphora/vase visual.",
+      "Facts card, relief media, welcome statement, checklist, schedule ledger, phrasebook, and FAQ sections are tiled in large rounded cells.",
+      "Several media panels are canvas or generated image layers rather than static CSS backgrounds."
+    ],
+    "evidence_files": [
+      "subagents/01-source-code-auditor/source-code-audit-summary.md",
+      "subagents/01-source-code-auditor/css-audit.json",
+      "evidence/css/stylesheet-audit.json",
+      "evidence/dom/computed-visible-elements.json",
+      "evidence/motion/interaction-audit.json"
+    ]
+  },
+  "visual_evidence": {
+    "screenshots": [
+      "evidence/screenshots/desktop-first-viewport.png",
+      "evidence/screenshots/desktop-full-page.png",
+      "evidence/screenshots/desktop-scroll-0.png",
+      "evidence/screenshots/desktop-scroll-1.png",
+      "evidence/screenshots/desktop-scroll-2.png",
+      "evidence/screenshots/desktop-scroll-3.png",
+      "evidence/screenshots/mobile-first-viewport.png",
+      "evidence/screenshots/mobile-full-page.png",
+      "evidence/motion/desktop-after-mouse-trace.png"
+    ],
+    "sections_sampled": [
+      "first viewport wordmark and amphora visual",
+      "facts card and relief hero",
+      "welcome statement and blue column block",
+      "checklist with roman numerals",
+      "day schedule ledger",
+      "FAQ rows"
+    ],
+    "computed_style_samples": [
+      "root background rgb(203,203,203), display:grid, three-column desktop layout",
+      "stone panels background rgb(220,219,213), radius 8px",
+      "facts inner card background rgb(232,232,232), radius 4px",
+      "primary text rgb(7,85,187), Albertus Nova Light, 14px body and 20px headings",
+      "link hover changes blue from rgb(7,85,187) to rgb(5,68,150)"
+    ],
+    "pixel_or_screenshot_comparisons": [
+      "User video frames 02/03/06 show local hover silvering on raised relief figures; frame 07 shows a central blue tablet flanked by white relief panels; frames show no custom cursor bubble or technical grid."
+    ]
+  },
+  "interaction_evidence": {
+    "hover_states": [
+      "Text links darken from #0755bb to #054496 on hover.",
+      "User recording confirms a location-specific silver/metallic change on raised relief figures when the cursor hovers over them.",
+      "FAQ rows use plus/minus controls and compact reveal behavior in the lower page."
+    ],
+    "focus_states": [
+      "Interactive links and controls must preserve visible focus rings in the generated implementation."
+    ],
+    "mousemove_effects": [
+      "No site-owned global cursor follower, bubble, halo, or pointer overlay is observed.",
+      "Cursor location affects only the local relief material/figure region in the user recording; demos must not add a page-level mouse effect."
+    ],
+    "scroll_effects": [
+      "Scrolling reveals a long tiled editorial board, maintaining 4px-like gutters and rounded panel rhythm.",
+      "Large image/canvas panels stay clipped inside rounded cells rather than floating above the layout."
+    ],
+    "timed_animations": [
+      "CSS contains shake, wobble, bounce, loading spin, and repeated pulse keyframes.",
+      "Play controls/icons use pulse keyframes that alternate blue/dark backgrounds and white icon fills."
+    ],
+    "lazy_loaded_states": [
+      "Generated Framer media and canvas panels load as the page hydrates; source access should include hydrated DOM, not only static HTML."
+    ],
+    "not_observed": [
+      "No separate paper grid, technical grid, blueprint grid, or repeating-linear-gradient background was observed.",
+      "No site-owned mouse-following hero artifact, cursor bubble, halo, or page-level spotlight was observed.",
+      "No dark app shell, SaaS dashboard chrome, terminal UI, or bento marketing card system was observed."
+    ]
+  },
+  "observed_absences": [
+    {
+      "trait": "no separate visible page-level grid overlay or background pattern",
+      "evidence": "01-source-code-auditor found CSS grid layout declarations but no repeating-linear-gradient, no data-framer-name containing grid, and no visible overlay grid; screenshots show tiled panels, not a paper/technical grid",
+      "do_not_generate": [
+        "technical grid",
+        "paper grid",
+        "blueprint lines",
+        "coordinate grid"
+      ]
+    },
+    {
+      "trait": "no gradient-wash hero",
+      "evidence": "computed backgroundImage is none for sampled root and primary panels; source tokens are flat gray, white, and blue",
+      "do_not_generate": [
+        "large purple gradient",
+        "SaaS glow",
+        "aurora background"
+      ]
+    },
+    {
+      "trait": "no dark app shell or terminal surface",
+      "evidence": "all sampled desktop/mobile screenshots are light warm gray stone with blue inscription text",
+      "do_not_generate": [
+        "dark dashboard",
+        "terminal panels",
+        "code editor chrome"
+      ]
+    },
+    {
+      "trait": "no ordinary photo-led travel layout",
+      "evidence": "media language is generated plaster relief, blue artifacts, ceramic vase, columns, and mythic figures rather than photos",
+      "do_not_generate": [
+        "stock photo cards",
+        "map/photo collage as primary style"
+      ]
+    }
+  ],
+  "identity": {
+    "site_type": "event",
+    "audience": "teams, communities, retreats, festivals, travel groups, and event organizers presenting a compact schedule",
+    "design_personality": [
+      "editorial",
+      "mythic",
+      "classical",
+      "poster-like",
+      "interactive",
+      "ceremonial",
+      "quietly premium"
+    ],
+    "summary": "A Framer-built interactive event itinerary style with a warm gray tiled board, oversized custom blue wordmark, active canvas/WebGL classical visuals, persistent white/silver clay relief media, Greek-blue inscription typography, paper facts cards, roman numeral packing lists, schedule ledgers, sticky desktop visual panels, pulse controls, and compact FAQ rows."
+  },
+  "tokens": {
+    "colors": [
+      {
+        "name": "stone-page",
+        "value": "#cbcbcb",
+        "usage": "outer page canvas and gutters",
+        "confidence": "measured",
+        "evidence": "root computed background rgb(203,203,203)"
+      },
+      {
+        "name": "warm-stone",
+        "value": "#dcdbd5",
+        "usage": "large rounded tile cells",
+        "confidence": "measured",
+        "evidence": "CSS token --token-ef9047f8 and computed panel backgrounds"
+      },
+      {
+        "name": "soft-line",
+        "value": "#e8e8e8",
+        "usage": "panel separators, inner card frames, subtle relief borders",
+        "confidence": "measured",
+        "evidence": "CSS token --token-8a218727"
+      },
+      {
+        "name": "greek-blue",
+        "value": "#0755bb",
+        "usage": "wordmark, heading, body copy, artifacts, roman numerals, controls",
+        "confidence": "measured",
+        "evidence": "CSS token --token-e2285b7a and computed text rgb(7,85,187)"
+      },
+      {
+        "name": "hover-blue",
+        "value": "#054496",
+        "usage": "link hover and deeper artifact state",
+        "confidence": "measured",
+        "evidence": "hover audit changed link color to rgb(5,68,150)"
+      },
+      {
+        "name": "plaster-white",
+        "value": "#ffffff",
+        "usage": "ceramic vase, relief figures, pale paper surfaces",
+        "confidence": "measured",
+        "evidence": "CSS token --token-f288f7c9"
+      },
+      {
+        "name": "silver-clay",
+        "value": "linear-gradient(135deg, #f5f5f2, #b6b6b0 42%, #f8f8f4 72%)",
+        "usage": "white/silver clay relief panels and local hover metallic response on raised figures",
+        "confidence": "measured-from-user-recording",
+        "evidence": "user video frames 02/03/06 show hovered relief figure darkening into silver/metallic tones while adjacent figures remain pale"
+      }
+    ],
+    "typography": {
+      "font_families": [
+        "ABC Stefan Bubble Tight or custom display substitute for oversized wordmark",
+        "Albertus Nova Light / Albertus Nova Regular for inscription headings and ledger copy",
+        "Albert Sans or Inter for small utility text when needed"
+      ],
+      "scale": [
+        "14px ledger copy",
+        "20px section headings",
+        "24-32px day titles",
+        "120-210px custom display wordmark on desktop"
+      ],
+      "weights": [
+        "300 for classical body",
+        "400 for bold classical labels",
+        "700 only for custom wordmark"
+      ],
+      "line_heights": [
+        "1.2 for headings",
+        "1.45-1.5 for compact ledger body"
+      ],
+      "letter_spacing": [
+        ".04em for uppercase classical headings",
+        "normal to .01em for body ledger rows"
+      ],
+      "notes": [
+        "All primary copy is blue, light-weight, and inscription-like.",
+        "The wordmark should be giant, irregular, blue, and poster-like, not a normal sans-serif headline."
+      ],
+      "evidence": [
+        "fontFaces in evidence/css/stylesheet-audit.json",
+        "computed-visible-elements.json h2/p samples"
+      ]
+    },
+    "spacing": {
+      "base_unit": "4px",
+      "section_gaps": [
+        "near-4px gutters between tiled panels",
+        "large 478px/957px desktop tile rhythm"
+      ],
+      "component_gaps": [
+        "24px inner facts-card padding",
+        "28px packing-list row spacing",
+        "dotted schedule row separators"
+      ],
+      "evidence": [
+        "desktop computed rects show 478.656px tile units with 2-4px offsets"
+      ]
+    },
+    "shape": {
+      "radii": [
+        "8px outer tile radius",
+        "4px facts card and inner frame radius",
+        "round ceramic vessel and column caps"
+      ],
+      "borders": [
+        "soft gray 1px inner frames",
+        "panel separation through background gutters rather than visible line grid"
+      ],
+      "shadows": [
+        "subtle inset plaster shadows",
+        "persistent silver/clay media uses highlight/shadow gradients, not heavy card shadows"
+      ],
+      "evidence": [
+        "computed panel borderRadius 8px, facts inner card radius 4px"
+      ]
+    },
+    "motion": {
+      "durations": [
+        "180-260ms link/control hover",
+        "2.4-4s pulse controls",
+        "slow timed artifact/canvas-style drift"
+      ],
+      "easing": [
+        "ease-out or ease-in-out for timed artifact drift",
+        "ease-in-out for pulse/wobble/bounce"
+      ],
+      "interaction_patterns": [
+        "timed rotating or drifting classical canvas/WebGL artifact over stone panels",
+        "persistent white/silver clay relief media treatment",
+        "local pointer-sensitive silvering on raised relief figures only",
+        "link darkens on hover",
+        "play/button icons pulse blue to dark",
+        "desktop sticky/long-scroll blue tablet section",
+        "FAQ plus/minus reveal"
+      ],
+      "evidence": [
+        "evidence/motion/interaction-audit.json",
+        "evidence/motion/desktop-after-mouse-trace.png",
+        "stylesheet keyframes pulse-*"
+      ]
+    }
+  },
+  "layout_patterns": [
+    {
+      "name": "interactive-wordmark-hero",
+      "description": "Use a full-width warm-stone tile with oversized irregular blue lettering and a central white ceramic artifact with slow timed drift/rotation.",
+      "responsive_behavior": "Desktop fills the first viewport horizontally; mobile crops the wordmark and keeps the artifact centered or simplified.",
+      "reuse_for": [
+        "event hero",
+        "festival title",
+        "cultural landing page"
+      ],
+      "evidence": [
+        "desktop-first-viewport.png",
+        "visual-motion-playwright-report.json timed animation samples"
+      ]
+    },
+    {
+      "name": "rounded-stone-tile-board",
+      "description": "Compose the page as a tiled board of large rounded warm-gray cells. The grid is structural, not a decorative background pattern.",
+      "responsive_behavior": "Desktop uses three equal columns with 1x, 2x, and 3x spans; mobile stacks cells while preserving rounded tile edges.",
+      "reuse_for": [
+        "event overview",
+        "resource guide",
+        "long-form itinerary"
+      ],
+      "evidence": [
+        "source-code-audit-summary.md CSS grid finding",
+        "computed-visible-elements.json panel rects"
+      ]
+    },
+    {
+      "name": "silver-clay-relief-panel",
+      "description": "Use white and silver-clay relief-style illustration panels. Implement local figure-level silvering on hover when recording/source evidence shows it; never add a global cursor bubble or page-level halo.",
+      "responsive_behavior": "Desktop can show wide relief tableaux; mobile uses single artifacts or simplified silhouettes.",
+      "reuse_for": [
+        "visual anchor",
+        "section divider",
+        "interactive artifact"
+      ],
+      "evidence": [
+        "user video frames 02/03/06 for local silvering",
+        "frame 07 for relief-panel and blue-tablet composition"
+      ]
+    },
+    {
+      "name": "facts-ledger-card",
+      "description": "A pale paper card nested inside a stone tile, with a centered uppercase title and two-column abbreviation/value rows.",
+      "responsive_behavior": "Keep the ledger two-column on mobile with shorter labels and reduced padding.",
+      "reuse_for": [
+        "event facts",
+        "location summary",
+        "quick guide"
+      ],
+      "evidence": [
+        "computed samples for The Facts card"
+      ]
+    },
+    {
+      "name": "roman-checklist-ledger",
+      "description": "A large tile with a blue uppercase section heading and two-column roman numeral checklist on pale stripes.",
+      "responsive_behavior": "Desktop uses two list columns; mobile stacks into one column but preserves right-aligned item names.",
+      "reuse_for": [
+        "packing list",
+        "requirements",
+        "resources"
+      ],
+      "evidence": [
+        "desktop-scroll-2.png",
+        "body-text.txt packing list"
+      ]
+    },
+    {
+      "name": "day-schedule-ledger",
+      "description": "Day sections use uppercase day/date headers, time/category columns, compact descriptions, and dotted separators.",
+      "responsive_behavior": "Mobile keeps row semantics and reduces type size instead of collapsing into unstructured paragraphs.",
+      "reuse_for": [
+        "agenda",
+        "festival schedule",
+        "team retreat plan"
+      ],
+      "evidence": [
+        "body-text.txt day schedule content",
+        "desktop-full-page.png"
+      ]
+    }
+  ],
+  "component_recipes": [
+    {
+      "component": "Timed Classical Artifact",
+      "visual_rules": [
+        "Place a white ceramic vase, medallion, or similar generic classical artifact above the wordmark.",
+        "Use blue inscription text on the artifact, but do not use the original event logo.",
+        "Artifact motion should use slow timed drift, wobble, or rotation to echo source canvas/WebGL movement."
+      ],
+      "states": [
+        "Default centered over wordmark.",
+        "Timed motion rotates or drifts the artifact.",
+        "Reduced motion keeps the artifact static."
+      ],
+      "implementation_notes": [
+        "Use CSS keyframes or canvas/WebGL when appropriate.",
+        "Use an original CSS/SVG shape or owned/generated image."
+      ],
+      "evidence": [
+        "visual-motion-auditor timed transform samples",
+        "stylesheet keyframes shake/wobble/bounce"
+      ]
+    },
+    {
+      "component": "Silver Clay Relief Panel",
+      "visual_rules": [
+        "Start as low-contrast white plaster relief on warm stone.",
+        "Use persistent silver-gray highlights with low-contrast plaster shadows.",
+        "On hover, localize metallic/silver response to the raised figure or exact affected material region; do not draw a page-level spotlight."
+      ],
+      "states": [
+        "default white bas-relief",
+        "local hovered silver/metallic relief region",
+        "focus visible outline for interactive panels"
+      ],
+      "implementation_notes": [
+        "Use CSS gradients, masks, pseudo-elements, or generated imagery; never hotlink source relief assets."
+      ],
+      "evidence": [
+        "user video frames 02/03/06",
+        "desktop-pointer-silver.png demo verification"
+      ]
+    },
+    {
+      "component": "Facts Ledger",
+      "visual_rules": [
+        "Use a pale paper card inside a warm-stone tile.",
+        "Center the uppercase heading.",
+        "Rows use short left abbreviations and right-aligned values in Greek blue."
+      ],
+      "states": [
+        "link hover darkens to hover-blue",
+        "focus ring on links"
+      ],
+      "implementation_notes": [
+        "Use neutral fictional data in demos; do not copy source attendee/hotel specifics."
+      ],
+      "evidence": [
+        "computed-visible-elements.json rows 5-19",
+        "hover audit for link color"
+      ]
+    },
+    {
+      "component": "Roman Checklist",
+      "visual_rules": [
+        "Use roman numerals as left indexes.",
+        "Alternate pale stripes over warm-stone background.",
+        "Right-align item names on desktop."
+      ],
+      "states": [
+        "row hover may add pale blue wash",
+        "keyboard focus on actionable items"
+      ],
+      "implementation_notes": [
+        "Allow wrapping on mobile; avoid fixed text widths that clip translations."
+      ],
+      "evidence": [
+        "desktop-scroll-2.png",
+        "body-text.txt checklist"
+      ]
+    },
+    {
+      "component": "Pulse Play / FAQ Control",
+      "visual_rules": [
+        "Use small blue circular or plus controls.",
+        "Pulse alternates blue/dark fill and white icon fill.",
+        "FAQ plus/minus is simple, geometric, and aligned far right."
+      ],
+      "states": [
+        "default",
+        "hover darker blue",
+        "pressed",
+        "expanded"
+      ],
+      "implementation_notes": [
+        "Respect prefers-reduced-motion and expose aria-expanded for accordions."
+      ],
+      "evidence": [
+        "stylesheet-audit.json pulse-* keyframes",
+        "lower-page FAQ DOM samples"
+      ]
+    }
+  ],
+  "iconography_and_media": {
+    "icon_style": "custom classical silhouettes, roman numerals, blue plus signs, ceramic vessels, columns, and pulse play icons",
+    "image_style": "white/silver clay reliefs, timed canvas-like classical visuals, blue artifacts, warm stone panels",
+    "safe_substitutions": [
+      "Use original CSS/SVG shapes, generated relief-style images, or open-license classical forms.",
+      "Replace original SOURCE EVENT text and imagery with fictional event content.",
+      "Use system or open fonts when ABC/Albertus fonts are unavailable."
+    ],
+    "evidence": [
+      "screenshots and fontFaces in stylesheet-audit.json"
+    ]
+  },
+  "contamination_checks": {
+    "forbidden_without_evidence": [
+      "technical grid",
+      "paper grid",
+      "blueprint background",
+      "purple gradient wash",
+      "dark dashboard shell",
+      "terminal UI",
+      "SaaS bento cards"
+    ],
+    "cross_template_risks": [
+      "Do not read structural tiled panels as a decorative technical grid; only structural rounded gutters are allowed.",
+      "Do not convert local relief silvering into a global pointer tracker, cursor bubble, CSS radial halo, or page-level spotlight.",
+      "Do not borrow Vercel-style grid, Stripe gradients, Linear dark product shell, or SkillsMP terminal patterns."
+    ],
+    "source_traits_not_to_copy": [
+      "SOURCE EVENT brand name and exact wordmark",
+      "Athens 2026 event logo",
+      "hotel names, attendee counts, exact itinerary, FAQ answers",
+      "source generated illustration assets and proprietary fonts unless licensed"
+    ]
+  },
+  "skill_candidate": {
+    "suggested_name": "front-athens-26",
+    "output_folder": "front-athens-26",
+    "scope": "Build original interactive event itinerary, retreat, festival, travel guide, cultural microsite, and editorial resource pages with a classical blue-on-stone visual system.",
+    "tags": [
+      "motion-feel",
+      "premium-feel",
+      "clean-layout",
+      "editorial-feel",
+      "event-feel",
+      "classical-feel",
+      "blue-white",
+      "interactive"
+    ],
+    "avoid": [
+      "Do not add a decorative grid, paper grid, or technical grid; use rounded structural tiles only.",
+      "Do not add a global cursor follower, pointer bubble, mouse halo, or page-level spotlight; recording only supports local relief silvering.",
+      "Do not dismiss hover-triggered metallic relief from computed-style-only evidence; use user video frames and pixel checks.",
+      "Do not copy source brand text, hotel details, attendee counts, exact schedule, or original illustrations.",
+      "Do not replace the classical blue-on-stone system with gradients, dark dashboards, terminal UI, or photo-heavy travel cards."
+    ]
+  },
+  "qa": {
+    "minimum_score": 9.8,
+    "blocking_rules": [
+      "Visible decorative grid background appears without source evidence.",
+      "Demo adds pointer-following, cursor bubble, mouse halo, or page-level spotlight behavior without source evidence.",
+      "Demo omits local relief silvering when user recording shows it.",
+      "Hero omits timed classical artifact/canvas-style motion.",
+      "Demo copies protected SOURCE EVENT content or source images.",
+      "Mobile layout overflows or clips dense ledger text.",
+      "Sticky/scroll tablet sections overlap, crop key text, or exit prematurely because scroll tracks were not tested."
+    ],
+    "required_demo_checks": [
+      "Timed screenshots show artifact/canvas-style movement.",
+      "Relief panels show persistent silver/clay material and local hover silvering without a global cursor bubble/halo.",
+      "Stage CSS has no repeating-linear-gradient grid and no technical grid background.",
+      "Facts ledger, relief panels, blue tablet, schedule ledger, and FAQ rows all appear.",
+      "Mobile screenshot shows stacked tiles without horizontal overflow.",
+      "Instant-scroll checks record actual scrollY and show no sibling card/tablet/control collisions.",
+      "Independent final arbiter fills scorecard before running score_extraction.py."
+    ]
+  }
+}

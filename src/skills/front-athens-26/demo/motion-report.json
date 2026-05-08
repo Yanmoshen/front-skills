@@ -1,0 +1,44 @@
+{
+  "source": "https://week.wild.plus/athens-26",
+  "user_recording": "user-provided screen recording",
+  "summary": "User recording confirms local silver/metallic changes on raised relief figures when the cursor hovers over them. The recording does not show a site-owned global cursor follower, bubble, halo, or spotlight.",
+  "implemented_motion": [
+    {
+      "name": "local relief silvering",
+      "source_evidence": "user video frames 02, 03, and 06 show the hovered relief figure turning darker silver while the rest of the relief remains pale stone",
+      "demo_implementation": "pointermove on [data-relief-panel] updates canvas-local pointer state; script applies a silver material overlay to nearby procedural relief figures rather than drawing a circular page-level halo",
+      "verification": "desktop-pointer-silver.png and verification-playwright.json show a large hover pixel delta"
+    },
+    {
+      "name": "slow artifact drift",
+      "source_evidence": "source uses Framer/generated visual runtime and animated artifact-like hero elements",
+      "demo_implementation": "artifactCanvas draws an original ceramic form with subtle timed drift and reduced-motion support",
+      "verification": "script.js has a single requestAnimationFrame loop; reduced-motion Playwright probe produced 0 screenshot-byte difference over 900ms"
+    },
+    {
+      "name": "blue tablet scroll section",
+      "source_evidence": "user video frame 07 shows a central blue tablet flanked by pale bas-relief panels",
+      "demo_implementation": "scroll-theatre contains left/right relief panels and a central blue tablet with compact white inscription text",
+      "verification": "desktop-scroll-theatre.png and instant-scroll overlap checks show no sibling collisions"
+    }
+  ],
+  "explicitly_not_implemented": [
+    "global cursor follower",
+    "mouse bubble",
+    "pointer halo",
+    "page-level radial spotlight",
+    "decorative technical grid",
+    "generic stretched-font wordmark"
+  ],
+  "screenshots": [
+    "demo/screenshots/desktop-first-viewport.png",
+    "demo/screenshots/desktop-pointer-silver.png",
+    "demo/screenshots/desktop-scroll-enter.png",
+    "demo/screenshots/desktop-scroll-theatre.png",
+    "demo/screenshots/desktop-scroll-exit.png",
+    "demo/screenshots/tablet-first-viewport.png",
+    "demo/screenshots/tablet-scroll-theatre.png",
+    "demo/screenshots/mobile-first-viewport.png",
+    "demo/screenshots/mobile-scroll-theatre.png"
+  ]
+}

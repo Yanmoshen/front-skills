@@ -1,0 +1,305 @@
+{
+  "errors": [],
+  "tabletErrors": [],
+  "mobileErrors": [],
+  "baseMetrics": {
+    "scrollWidth": 1440,
+    "bodyScrollWidth": 1440,
+    "innerWidth": 1440,
+    "probe": {
+      "panels": 3,
+      "canvases": 4,
+      "hasCustomCursorFollower": false,
+      "hasPointerReliefPanels": true
+    },
+    "hasCursorLikeElement": false,
+    "hasDataMetalPanel": false
+  },
+  "tabletMetrics": {
+    "scrollWidth": 1024,
+    "bodyScrollWidth": 1024,
+    "innerWidth": 1024
+  },
+  "mobileMetrics": {
+    "scrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "innerWidth": 390
+  },
+  "hoverPixelByteDiff": 408845,
+  "scrollChecks": [
+    {
+      "scrollY": 0,
+      "visible": [
+        {
+          "i": 0,
+          "cls": "facts-card",
+          "left": 4,
+          "top": 386,
+          "right": 467.125,
+          "bottom": 904,
+          "width": 463.125,
+          "height": 518,
+          "visible": true
+        },
+        {
+          "i": 1,
+          "cls": "relief-panel relief-panel--wide",
+          "left": 471.125,
+          "top": 386,
+          "right": 1436,
+          "bottom": 904,
+          "width": 964.875,
+          "height": 518,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 450,
+      "visible": [
+        {
+          "i": 0,
+          "cls": "facts-card",
+          "left": 4,
+          "top": -64,
+          "right": 467.125,
+          "bottom": 454,
+          "width": 463.125,
+          "height": 518,
+          "visible": true
+        },
+        {
+          "i": 1,
+          "cls": "relief-panel relief-panel--wide",
+          "left": 471.125,
+          "top": -64,
+          "right": 1436,
+          "bottom": 454,
+          "width": 964.875,
+          "height": 518,
+          "visible": true
+        },
+        {
+          "i": 2,
+          "cls": "blue-tablet",
+          "left": 555,
+          "top": 458,
+          "right": 885,
+          "bottom": 1334,
+          "width": 330,
+          "height": 876,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 900,
+      "visible": [
+        {
+          "i": 0,
+          "cls": "facts-card",
+          "left": 4,
+          "top": -514,
+          "right": 467.125,
+          "bottom": 4,
+          "width": 463.125,
+          "height": 518,
+          "visible": true
+        },
+        {
+          "i": 1,
+          "cls": "relief-panel relief-panel--wide",
+          "left": 471.125,
+          "top": -514,
+          "right": 1436,
+          "bottom": 4,
+          "width": 964.875,
+          "height": 518,
+          "visible": true
+        },
+        {
+          "i": 2,
+          "cls": "blue-tablet",
+          "left": 555,
+          "top": 12,
+          "right": 885,
+          "bottom": 888,
+          "width": 330,
+          "height": 876,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 1350,
+      "visible": [
+        {
+          "i": 2,
+          "cls": "blue-tablet",
+          "left": 555,
+          "top": 12,
+          "right": 885,
+          "bottom": 888,
+          "width": 330,
+          "height": 876,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 1800,
+      "visible": [
+        {
+          "i": 2,
+          "cls": "blue-tablet",
+          "left": 555,
+          "top": 12,
+          "right": 885,
+          "bottom": 888,
+          "width": 330,
+          "height": 876,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 2400,
+      "visible": [
+        {
+          "i": 2,
+          "cls": "blue-tablet",
+          "left": 555,
+          "top": -298,
+          "right": 885,
+          "bottom": 578,
+          "width": 330,
+          "height": 876,
+          "visible": true
+        },
+        {
+          "i": 3,
+          "cls": "ledger-card",
+          "left": 4,
+          "top": 582,
+          "right": 755.578125,
+          "bottom": 1482,
+          "width": 751.578125,
+          "height": 900,
+          "visible": true
+        },
+        {
+          "i": 4,
+          "cls": "sound-card",
+          "left": 759.578125,
+          "top": 582,
+          "right": 1436,
+          "bottom": 1482,
+          "width": 676.421875,
+          "height": 900,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 3200,
+      "visible": [
+        {
+          "i": 3,
+          "cls": "ledger-card",
+          "left": 4,
+          "top": -218,
+          "right": 755.578125,
+          "bottom": 682,
+          "width": 751.578125,
+          "height": 900,
+          "visible": true
+        },
+        {
+          "i": 4,
+          "cls": "sound-card",
+          "left": 759.578125,
+          "top": -218,
+          "right": 1436,
+          "bottom": 682,
+          "width": 676.421875,
+          "height": 900,
+          "visible": true
+        },
+        {
+          "i": 5,
+          "cls": "faq-card",
+          "left": 4,
+          "top": 686,
+          "right": 755.578125,
+          "bottom": 1134,
+          "width": 751.578125,
+          "height": 448,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "scrollY": 3418,
+      "visible": [
+        {
+          "i": 3,
+          "cls": "ledger-card",
+          "left": 4,
+          "top": -436,
+          "right": 755.578125,
+          "bottom": 464,
+          "width": 751.578125,
+          "height": 900,
+          "visible": true
+        },
+        {
+          "i": 4,
+          "cls": "sound-card",
+          "left": 759.578125,
+          "top": -436,
+          "right": 1436,
+          "bottom": 464,
+          "width": 676.421875,
+          "height": 900,
+          "visible": true
+        },
+        {
+          "i": 5,
+          "cls": "faq-card",
+          "left": 4,
+          "top": 468,
+          "right": 755.578125,
+          "bottom": 916,
+          "width": 751.578125,
+          "height": 448,
+          "visible": true
+        }
+      ],
+      "overlaps": []
+    }
+  ],
+  "reducedMotion": {
+    "errors": [],
+    "screenshotByteDiffOver900ms": 0,
+    "focusFirstTab": {
+      "tag": "BUTTON",
+      "text": "I love quiet Fridays",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px",
+      "outlineColor": "rgba(7, 85, 187, 0.86)",
+      "rect": {
+        "left": 832.578125,
+        "top": 421,
+        "right": 1363,
+        "bottom": 479
+      }
+    }
+  }
+}

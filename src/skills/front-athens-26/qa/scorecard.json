@@ -1,0 +1,152 @@
+{
+  "minimum_score": 9.8,
+  "scoring_review": {
+    "arbiter_role": "08-final-arbiter independent sixth-redo review",
+    "independent_from": [
+      "sixth redo implementation author",
+      "previous 08-final-arbiter reviews",
+      "score_extraction.py",
+      "subagents 01-07"
+    ],
+    "evidence_reviewed": [
+      "global skills/front-athens-26\\references\\qa-scorecard.md",
+      "global skills/front-athens-26\\qa\\blocking-rules.md",
+      "global skills/front-athens-26\\demo\\index.html",
+      "global skills/front-athens-26\\demo\\styles.css",
+      "global skills/front-athens-26\\demo\\script.js",
+      "global skills/front-athens-26\\demo\\verification-playwright.json",
+      "global skills/front-athens-26\\demo\\verification.md",
+      "global skills/front-athens-26\\demo\\motion-report.json",
+      "global skills/front-athens-26\\demo\\screenshots\\desktop-first-viewport.png",
+      "global skills/front-athens-26\\demo\\screenshots\\desktop-pointer-silver.png",
+      "global skills/front-athens-26\\demo\\screenshots\\desktop-scroll-enter.png",
+      "global skills/front-athens-26\\demo\\screenshots\\desktop-scroll-theatre.png",
+      "global skills/front-athens-26\\demo\\screenshots\\desktop-scroll-exit.png",
+      "global skills/front-athens-26\\demo\\screenshots\\tablet-first-viewport.png",
+      "global skills/front-athens-26\\demo\\screenshots\\tablet-scroll-theatre.png",
+      "global skills/front-athens-26\\demo\\screenshots\\mobile-first-viewport.png",
+      "global skills/front-athens-26\\demo\\screenshots\\mobile-scroll-theatre.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frame-manifest.json",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-01.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-02.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-03.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-04.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-05.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-06.png",
+      "global skills/front-athens-26\\evidence\\motion\\user-recording-frames\\frame-07.png",
+      "global skills/front-athens-26\\subagents\\03-visual-motion-auditor\\findings.md",
+      "global skills/front-athens-26\\evidence\\motion\\targeted-hover-metallic-report.json",
+      "fresh independent Playwright probe against global skills/front-athens-26/demo/index.html at 1440x900, 1024x768, and 390x844"
+    ],
+    "demo_reviewed": true,
+    "judgment_notes": "This sixth-redo scorecard supersedes the stale 8.32 overwrite that cited old sticky/tablet crop and stale screenshot defects. Current files do not support those old blockers: styles.css uses overflow-x: clip, screenshots were rebuilt on 2026-05-08, and verification-playwright.json shows errors 0, overlaps 0, reduced-motion diff 0, and the desktop blue tablet fully pinned at scrollY 900/1350/1800. The sixth redo adds small but real visual craft improvements: the wordmark now has carved light/dark edge shadows, and relief figures include body grooves and drapery/fold lines. Rebuilt screenshots show the relief panels read more sculptural, and verification-playwright.json records hoverPixelByteDiff 408845. Independent Playwright checks found no page errors, no cursor-like DOM elements, no pointer-following radial/halo/spotlight CSS, no horizontal overflow at desktop/tablet/mobile widths, no sibling overlaps at sampled scroll offsets, a complete desktop blue tablet at scrollY 900/1350/1800, reduced-motion diff of 0 over 900ms, and first Tab focus with a 3px blue outline. No blocking issue is currently triggered. The score remains 9.75, so the latest delta is 0.03 and within the <=0.5 convergence rule. It still fails the strict >9.8 release gate: the remaining gap is narrow but real, centered on source-level visual fidelity rather than stability. Source user frames still show more irregular/custom SOURCE EVENT lettering, more complex generated relief anatomy/material, and a more polished long-scroll tablet theater. At this point the demo is stable and publishable as a website preview only if explicitly marked QA-not-passed-9.8; it should not be represented as release-gate-passed."
+  },
+  "iteration_review": {
+    "previous_score": 9.72,
+    "latest_full_rework_delta": 0.03,
+    "stop_rule_satisfied": false,
+    "notes": "The latest full rework delta is within the <=0.5 convergence limit, but the score is 9.75, below the required >9.8 release gate. Any stale 8.32 result based on old sticky crop or stale screenshots is superseded by current verification and screenshots."
+  },
+  "blocking_issues": [],
+  "dimensions": [
+    {
+      "id": "similarity",
+      "name": "Similarity to source style",
+      "weight": 1.5,
+      "score": 9.72,
+      "responsible_subagent": "04-design-system-synthesizer, 05-demo-implementation-reviewer, 08-final-arbiter",
+      "evidence": "The current demo keeps the custom SVG title, internal etched lines, wide-screen creature, and now adds carved light/dark wordmark edge shadows plus more relief body/fold linework. Screenshots show a closer blue/stone event board. It remains below 9.8 because user frame 05's source lettering is still sharper and more idiosyncratic, while the demo title reads blockier; user frames 02/06/07 still show richer generated sculptural reliefs than the procedural figures.",
+      "required_fix": "For 9.8+, move beyond micro-shading and rebuild the original SVG letter silhouettes and relief figures with higher-fidelity sculptural anatomy/material."
+    },
+    {
+      "id": "sensitivity",
+      "name": "Interaction sensitivity and motion fidelity",
+      "weight": 1.0,
+      "score": 9.8,
+      "responsible_subagent": "03-visual-motion-auditor, 05-demo-implementation-reviewer, 08-final-arbiter",
+      "evidence": "script.js still scopes pointer handling to [data-relief-panel]. verification-playwright.json records hoverPixelByteDiff 408845 after the added linework. Independent probing found zero cursor-like elements and no pointer-following radial/halo/spotlight rule. The hover silvering remains local to relief figures, matching user frames 02/03/06.",
+      "required_fix": "For 9.8+, provide targeted hover evidence for each relief panel and tune the silver response so it follows the most visually prominent figure under the pointer more precisely."
+    },
+    {
+      "id": "motion_material_scroll",
+      "name": "Motion, material, and scroll behavior",
+      "weight": 1.0,
+      "score": 9.76,
+      "responsible_subagent": "03-visual-motion-auditor, 05-demo-implementation-reviewer, 08-final-arbiter",
+      "evidence": "The local material overlay, garment/body linework, and wordmark edge shadows improve perceived material complexity. verification-playwright.json and independent instant-scroll checks confirm desktop scrollY 900, 1350, and 1800 keep the blue tablet fully visible at top 12/bottom 888 with no overlap. Reduced-motion diff remains 0. Remaining gap: source material depth and long-scroll theater still feel richer and more polished than the demo's procedural approximation.",
+      "required_fix": "For 9.8+, increase sculptural relief depth and tablet scroll choreography with a higher-fidelity visual pass, then capture multi-frame hover and scroll evidence."
+    },
+    {
+      "id": "source_evidence",
+      "name": "Source-code evidence coverage",
+      "weight": 1.1,
+      "score": 9.86,
+      "responsible_subagent": "01-source-code-auditor, 02-dom-css-auditor, 03-visual-motion-auditor, 08-final-arbiter",
+      "evidence": "The in-folder user-recording frame manifest and seven frames remain present. 03 findings and targeted-hover-metallic-report.json continue to supersede the old computed-style-only hover absence conclusion. Current demo files, regenerated screenshots, and verification-playwright.json support the sixth redo claims.",
+      "required_fix": "None blocking."
+    },
+    {
+      "id": "maintainability",
+      "name": "Production maintainability",
+      "weight": 1.1,
+      "score": 9.57,
+      "responsible_subagent": "05-demo-implementation-reviewer, 07-performance-security-qa",
+      "evidence": "The implementation remains self-contained and readable, with clear HTML sections, CSS tokens, responsive breakpoints, and isolated canvas helpers. The added creature function is localized. The canvas file is growing and still bespoke, which is acceptable for this demo but not ideal as a reusable production primitive.",
+      "required_fix": "For 9.8+, document the drawing and scroll invariants or split canvas motifs into clearer reusable helpers."
+    },
+    {
+      "id": "responsive",
+      "name": "Responsive visual stability",
+      "weight": 1.1,
+      "score": 9.85,
+      "responsible_subagent": "06-accessibility-responsive-qa, 08-final-arbiter",
+      "evidence": "verification-playwright.json and independent probes found scrollWidth equals viewport width at 1440, 1024, and 390, with no sampled overlap. Desktop sticky tablet remains complete at the named offsets. The rebuilt mobile-scroll screenshot no longer exposes the added creature as a partial abstract crop before the tablet reveal, because drawReliefCreature is skipped on narrow canvases.",
+      "required_fix": "None blocking. For 9.8+, any remaining responsive work is polish rather than a stability fix."
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "weight": 1.0,
+      "score": 9.85,
+      "responsible_subagent": "06-accessibility-responsive-qa, 08-final-arbiter",
+      "evidence": "The page keeps semantic main/section/article structure, labelled headings, decorative canvases aria-hidden, FAQ aria-expanded, readable contrast, reduced-motion handling, and a 3px blue focus-visible outline. verification-playwright.json and the independent probe both confirmed first Tab focus on the first sound button with a solid 3px rgba(7,85,187,0.86) outline.",
+      "required_fix": "None blocking."
+    },
+    {
+      "id": "content_brand",
+      "name": "Content and brand-tone fit",
+      "weight": 0.9,
+      "score": 9.6,
+      "responsible_subagent": "01-source-code-auditor, 07-performance-security-qa, 08-final-arbiter",
+      "evidence": "The demo keeps fictional MYTH WEEK, Harbor House, May 16-19, and original itinerary copy, avoiding exact SOURCE EVENT/source hotel/source address reuse. The tone is close, but the tablet text and lower content still feel more generic than the source's polished travel-event voice.",
+      "required_fix": "For 9.8+, refine copy cadence and line breaks without copying protected wording or private event details."
+    },
+    {
+      "id": "performance",
+      "name": "Performance and runtime stability",
+      "weight": 0.9,
+      "score": 9.77,
+      "responsible_subagent": "07-performance-security-qa, 08-final-arbiter",
+      "evidence": "The demo loads locally with no external runtime and no page errors in independent desktop/tablet/mobile probes. Reduced-motion freezes continuous animation with a 0 screenshot-byte diff over 900ms. Continuous canvas drawing is still not backed by a formal frame-time budget, but runtime stability is strong.",
+      "required_fix": "For 9.8+, add a lightweight frame-time or CPU sanity check for the animated canvas loop."
+    },
+    {
+      "id": "security_licensing",
+      "name": "Security, privacy, and licensing safety",
+      "weight": 0.8,
+      "score": 9.66,
+      "responsible_subagent": "07-performance-security-qa, 08-final-arbiter",
+      "evidence": "The demo loads no external scripts, fonts, images, APIs, or source assets. It uses original fictional copy and procedural art and avoids private venue/address details.",
+      "required_fix": "None for this dimension."
+    },
+    {
+      "id": "reproducibility",
+      "name": "Reproducibility and artifact completeness",
+      "weight": 0.6,
+      "score": 9.88,
+      "responsible_subagent": "08-final-arbiter",
+      "evidence": "Required demo files exist, screenshots were regenerated for the sixth redo, verification-playwright.json is current, user-recording frames remain in evidence/motion, and iteration history records prior calibration/reviews. Release still fails by score threshold, not artifact absence.",
+      "required_fix": "None blocking."
+    }
+  ]
+}

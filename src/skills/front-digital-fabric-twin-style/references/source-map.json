@@ -1,0 +1,163 @@
+{
+  "url": "https://www.twinbru.com/",
+  "content_type": "text/html; charset=utf-8",
+  "page_inventory": "references\\page-inventory.json",
+  "selected_routes": [
+    {
+      "url": "https://www.twinbru.com/",
+      "source": "seed url",
+      "archetype": "home",
+      "priority": 100,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/api",
+      "source": "anchor",
+      "archetype": "docs",
+      "priority": 76,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/about",
+      "source": "anchor",
+      "archetype": "company",
+      "priority": 68,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/contact",
+      "source": "anchor",
+      "archetype": "contact",
+      "priority": 60,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/vlogs",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/engine",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/cookies",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/services",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/3d-textures",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/partnerships",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/general-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "C"
+    },
+    {
+      "url": "https://www.twinbru.com/twinbru-app-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "C"
+    }
+  ],
+  "route_files": [],
+  "html_files": [
+    "evidence\\source\\index.html"
+  ],
+  "css_files": [],
+  "css_failures": [],
+  "script_files": [
+    "https://www.twinbru.com/webpack-runtime-d908b53d20ab4af1d3ab.js",
+    "https://www.twinbru.com/framework-a6ddc65c5562be355b9e.js",
+    "https://www.twinbru.com/fb7d5399-5c581ddfe08e5cd33a9e.js",
+    "https://www.twinbru.com/94726e6d-7788c3a3433335b0b07f.js",
+    "https://www.twinbru.com/app-cd8825b2944120fd8192.js"
+  ],
+  "asset_files": [
+    "https://www.twinbru.com/img/frames/ring/654/webp/070.webp",
+    "https://www.twinbru.com/img/partnerships/pantone/logo.svg",
+    "https://www.twinbru.com/img/partnerships/x-rite/logo.svg",
+    "https://www.twinbru.com/img/partnerships/adobe/logo.svg",
+    "https://www.twinbru.com/img/partnerships/nvidia/logo.svg",
+    "https://www.twinbru.com/img/partnerships/chaos/logo.svg",
+    "https://www.twinbru.com/img/partnerships/substance/logo.svg",
+    "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_w480.webp",
+    "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_w820.webp",
+    "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_w1280.webp",
+    "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_w2560.webp",
+    "https://www.twinbru.com/img/use-cases/furniture-brands/thumbnail_fb.png",
+    "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_w480.webp",
+    "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_w820.webp",
+    "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_w1280.webp",
+    "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_w2560.webp",
+    "https://www.twinbru.com/img/use-cases/interior-concepts/thumbnail_fb.png",
+    "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_w480.webp",
+    "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_w820.webp",
+    "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_w1280.webp",
+    "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_w2560.webp",
+    "https://www.twinbru.com/img/use-cases/leisure-industry/thumbnail_fb.png",
+    "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_w480.webp",
+    "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_w820.webp",
+    "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_w1280.webp",
+    "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_w2560.webp",
+    "https://www.twinbru.com/img/use-cases/fabric-distribution/thumbnail_fb.png",
+    "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_w480.webp",
+    "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_w820.webp",
+    "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_w1280.webp",
+    "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_w2560.webp",
+    "https://www.twinbru.com/img/use-cases/manufacturing/thumbnail_fb.png",
+    "https://www.twinbru.com/img/logo/blue.svg"
+  ]
+}

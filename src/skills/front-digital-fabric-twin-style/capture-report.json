@@ -1,0 +1,171 @@
+{
+  "capturedAt": "2026-05-08T06:27:05.803Z",
+  "routes": [
+    {
+      "url": "https://www.twinbru.com/",
+      "source": "seed url",
+      "archetype": "home",
+      "priority": 100,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A",
+      "slug": "home",
+      "scroll_positions": [
+        0,
+        3556,
+        6889
+      ],
+      "motion_frames": [
+        "evidence/motion/home-timed-0.png",
+        "evidence/motion/home-timed-1.png",
+        "evidence/motion/home-timed-2.png"
+      ]
+    },
+    {
+      "url": "https://www.twinbru.com/api",
+      "source": "anchor",
+      "archetype": "docs",
+      "priority": 76,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A",
+      "slug": "api",
+      "scroll_positions": [
+        0,
+        1064,
+        2062
+      ],
+      "motion_frames": [
+        "evidence/motion/api-timed-0.png",
+        "evidence/motion/api-timed-1.png",
+        "evidence/motion/api-timed-2.png"
+      ]
+    },
+    {
+      "url": "https://www.twinbru.com/about",
+      "source": "anchor",
+      "archetype": "company",
+      "priority": 68,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A",
+      "slug": "about",
+      "scroll_positions": [
+        0,
+        2729,
+        5287
+      ],
+      "motion_frames": [
+        "evidence/motion/about-timed-0.png",
+        "evidence/motion/about-timed-1.png",
+        "evidence/motion/about-timed-2.png"
+      ]
+    },
+    {
+      "url": "https://www.twinbru.com/contact",
+      "source": "anchor",
+      "archetype": "contact",
+      "priority": 60,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A",
+      "slug": "contact",
+      "scroll_positions": [
+        0,
+        472,
+        915
+      ],
+      "motion_frames": [
+        "evidence/motion/contact-timed-0.png",
+        "evidence/motion/contact-timed-1.png",
+        "evidence/motion/contact-timed-2.png"
+      ]
+    },
+    {
+      "url": "https://www.twinbru.com/vlogs",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A",
+      "slug": "vlogs",
+      "scroll_positions": [
+        0,
+        937,
+        1816
+      ],
+      "motion_frames": [
+        "evidence/motion/vlogs-timed-0.png",
+        "evidence/motion/vlogs-timed-1.png",
+        "evidence/motion/vlogs-timed-2.png"
+      ]
+    },
+    {
+      "url": "https://www.twinbru.com/engine",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B",
+      "slug": "engine"
+    },
+    {
+      "url": "https://www.twinbru.com/cookies",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B",
+      "slug": "cookies"
+    },
+    {
+      "url": "https://www.twinbru.com/services",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B",
+      "slug": "services"
+    },
+    {
+      "url": "https://www.twinbru.com/3d-textures",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B",
+      "slug": "3d-textures"
+    },
+    {
+      "url": "https://www.twinbru.com/partnerships",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B",
+      "slug": "partnerships"
+    }
+  ],
+  "cssBlocks": [
+    {
+      "index": 0,
+      "attrs": [
+        [
+          "data-href",
+          "/styles.afa6edef6cb56b4d1b71.css"
+        ],
+        [
+          "data-identity",
+          "gatsby-global-css"
+        ]
+      ],
+      "length": 247177
+    }
+  ]
+}

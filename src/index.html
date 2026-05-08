@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>前端设计模板 Skills</title>
+    <meta name="description" content="从优秀网站风格系统中提炼出的前端设计模板 Skills。">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23171717' d='M32 6 60 56H4z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./styles.css?v=202605081445">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" data-i18n-aria-label="brand.homeLabel" aria-label="前端设计模板首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span data-i18n="brand.name">风格模板</span>
+      </a>
+      <nav class="top-nav top-nav--segmented" data-i18n-aria-label="nav.primaryLabel" aria-label="主导航">
+        <a class="nav-link is-active" href="#generate-skills" data-i18n="nav.generateSkills">生成 Skills</a>
+        <a class="nav-link" href="#gallery" data-i18n="nav.templates">模板</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle data-i18n-aria-label="theme.aria" aria-label="切换黑白主题">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+          <span class="sr-only" data-theme-label>切换到黑色页面</span>
+        </button>
+        <button class="language-toggle" type="button" data-language-toggle data-i18n-aria-label="language.aria" aria-label="切换语言">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-shell" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <h1 id="page-title" data-i18n="hero.title">可复用的前端设计模板 Skills。</h1>
+          <p data-i18n="hero.description">本站的模板 Skills 来自现有网站：先提取前端样式，分析颜色、排版、布局、组件和交互节奏，再整理成可复用的风格模板 Skill。</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-grid"></div>
+          <div class="spectrum-field"></div>
+          <div class="skill-core">
+            <span></span>
+          </div>
+          <div class="orbit orbit-a" data-i18n="orbit.tokens">设计令牌</div>
+          <div class="orbit orbit-b" data-i18n="orbit.layout">布局</div>
+          <div class="orbit orbit-c" data-i18n="orbit.components">组件</div>
+        </div>
+      </section>
+
+      <section id="generate-skills" class="generator-section" aria-labelledby="generator-title">
+        <div class="generator-copy">
+          <span class="section-kicker" data-i18n="generator.kicker">生成 Skills</span>
+          <h2 id="generator-title" data-i18n="generator.title">从一个网站链接生成前端风格 Skill。</h2>
+          <p data-i18n="generator.body">提取样式使用的是 web-style-skill-maker。给它一个网站链接，它会读取源代码、DOM、CSS、JS、截图和交互状态，把可复用的设计语言拆成颜色、字体、间距、布局、组件和动效规则，再输出适合 Agent 调用的完整 Skill 文件夹。</p>
+        </div>
+        <div class="generator-panel">
+          <div class="generator-panel__header">
+            <span data-i18n="generator.skillLabel">提取样式 Skill</span>
+            <code data-i18n="generator.skillName">$web-style-skill-maker</code>
+          </div>
+          <ol class="generator-steps" aria-label="style extraction workflow">
+            <li>
+              <strong data-i18n="generator.stepUrl">输入网站链接</strong>
+              <span data-i18n="generator.stepUrlBody">公开官网、产品页、文档页或仪表盘截图。</span>
+            </li>
+            <li>
+              <strong data-i18n="generator.stepExtract">提取视觉系统</strong>
+              <span data-i18n="generator.stepExtractBody">颜色、字体、栅格、卡片、按钮、导航和响应式规则。</span>
+            </li>
+            <li>
+              <strong data-i18n="generator.stepSkill">生成模板 Skill</strong>
+              <span data-i18n="generator.stepSkillBody">转换成原创、可复用、可安装的前端设计模板。</span>
+            </li>
+          </ol>
+          <div class="generator-command">
+            <code>Use $web-style-skill-maker to analyze https://example.com/</code>
+          </div>
+          <div id="generator-install" class="generator-install" data-generator-install></div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery" aria-live="polite"></section>
+    </main>
+
+    <script type="module" src="./main.js?v=202605081445"></script>
+  </body>
+</html>

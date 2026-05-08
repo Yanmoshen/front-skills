@@ -1,0 +1,883 @@
+{
+  "extracted_at": "2026-05-07T19:45:03.9710373+08:00",
+  "css_files": [
+    {
+      "file": "evidence/css/inline-style-01-fonts.css",
+      "length": 11205
+    },
+    {
+      "file": "evidence/css/inline-style-02-breakpoints.css",
+      "length": 318
+    },
+    {
+      "file": "evidence/css/inline-style-03-framer-ssr.css",
+      "length": 287919
+    },
+    {
+      "file": "evidence/css/inline-style-04.css",
+      "length": 98
+    },
+    {
+      "file": "evidence/css/inline-style-05.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-06.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-07.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-08.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-09.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-10.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-100.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-101.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-102.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-103.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-104.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-105.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-106.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-107.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-108.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-109.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-11.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-110.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-111.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-112.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-113.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-114.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-115.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-116.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-117.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-118.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-119.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-12.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-120.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-121.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-122.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-123.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-124.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-125.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-126.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-127.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-128.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-129.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-13.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-130.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-131.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-132.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-133.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-134.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-135.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-136.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-137.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-138.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-139.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-14.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-140.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-141.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-15.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-16.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-17.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-18.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-19.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-20.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-21.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-22.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-23.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-24.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-25.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-26.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-27.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-28.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-29.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-30.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-31.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-32.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-33.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-34.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-35.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-36.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-37.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-38.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-39.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-40.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-41.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-42.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-43.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-44.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-45.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-46.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-47.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-48.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-49.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-50.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-51.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-52.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-53.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-54.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-55.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-56.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-57.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-58.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-59.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-60.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-61.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-62.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-63.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-64.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-65.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-66.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-67.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-68.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-69.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-70.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-71.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-72.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-73.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-74.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-75.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-76.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-77.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-78.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-79.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-80.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-81.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-82.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-83.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-84.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-85.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-86.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-87.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-88.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-89.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-90.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-91.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-92.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-93.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-94.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-95.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-96.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-97.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-98.css",
+      "length": 365
+    },
+    {
+      "file": "evidence/css/inline-style-99.css",
+      "length": 365
+    }
+  ],
+  "custom_property_count": 168,
+  "token_property_count": 25,
+  "token_properties": [
+    "--token-023a37c1-c8ff-4a9a-8397-dfcbd450a34c:#faffa3",
+    "--token-06ac86f6-a97e-449f-94f5-d4da25d3a6c5:#f5ff2e",
+    "--token-07dc44a0-eca3-4e61-b3b4-8b06afdb74f7:#0e5727",
+    "--token-0ae030bf-f269-48cc-9cbe-e6bd1a5c39f9:#0755bb52",
+    "--token-1ab1e960-33e4-4d85-a81b-20b450492732:#000",
+    "--token-27023b85-823f-4cc7-92d6-0e5624a5dabf:#fff",
+    "--token-3667501d-3cd4-4612-be72-60a64cf3fb61:#0817a3",
+    "--token-62981192-e9a9-402a-85ea-846f1e4b629a:#fffccb",
+    "--token-6b583013-9444-4f37-b67d-b05165567089:#d0eeff",
+    "--token-768673a6-35c5-4023-a00a-09af54ff8999:#cbcbcb",
+    "--token-8a218727-596f-44a7-a4aa-95cd6fd20d4e:#e8e8e8",
+    "--token-8ca29dc9-c5c8-4ca9-9775-48842f3295a5:#c8d4e340",
+    "--token-8d4496f7-052e-41cb-b33d-c3a3de934b94:#000",
+    "--token-bd77f41a-8202-4fba-8737-0da1e766ceee:#5700c2",
+    "--token-ca355cd8-6f12-4748-a27c-e9f671b5bcc0:#f8e8ff",
+    "--token-d78c2d68-3c56-4507-832d-cd6e0d97cf62:#dcffe8",
+    "--token-e2285b7a-204d-4e1f-a311-75ebc1491253:#0755bb",
+    "--token-e5691ec6-2fee-4e03-90e6-1ee103f57147:#fff",
+    "--token-e5c97473-8513-436f-be92-a548cd47c532:#ff7f00",
+    "--token-ed364879-f1a6-46fb-adfa-562f605a2417:#54b9f4",
+    "--token-ef9047f8-3e33-429f-a405-a6db251c1fac:#dcdbd5",
+    "--token-f288f7c9-86b9-4c28-bbd1-e9dbf1d8830c:#fff",
+    "--token-f9409b79-b249-4a33-9ad3-70e6ba0abe7c:#dce7ff",
+    "--token-fcaa8159-e916-4a75-a70a-fe5feafa9820:#054496",
+    "--token-fd2b518d-efac-470c-8a07-691a13989177:#82004a"
+  ],
+  "keyframe_count": 274,
+  "keyframes": [
+    "pulse-0ax2fcr",
+    "pulse-0ax2fcr-icon",
+    "pulse-0ncd09f",
+    "pulse-0ncd09f-icon",
+    "pulse-0t728ju",
+    "pulse-0t728ju-icon",
+    "pulse-0wl942b",
+    "pulse-0wl942b-icon",
+    "pulse-1ct3si2",
+    "pulse-1ct3si2-icon",
+    "pulse-1d19gc7",
+    "pulse-1d19gc7-icon",
+    "pulse-2lca6ze",
+    "pulse-2lca6ze-icon",
+    "pulse-34o1bl8",
+    "pulse-34o1bl8-icon",
+    "pulse-38yokzc",
+    "pulse-38yokzc-icon",
+    "pulse-4kls6p3",
+    "pulse-4kls6p3-icon",
+    "pulse-4ltzj35",
+    "pulse-4ltzj35-icon",
+    "pulse-5ep0n2c",
+    "pulse-5ep0n2c-icon",
+    "pulse-65quhcv",
+    "pulse-65quhcv-icon",
+    "pulse-669jjai",
+    "pulse-669jjai-icon",
+    "pulse-6ckynlv",
+    "pulse-6ckynlv-icon",
+    "pulse-6ok3p4n",
+    "pulse-6ok3p4n-icon",
+    "pulse-6xho9gk",
+    "pulse-6xho9gk-icon",
+    "pulse-7crctex",
+    "pulse-7crctex-icon",
+    "pulse-7dz5we5",
+    "pulse-7dz5we5-icon",
+    "pulse-7iznsea",
+    "pulse-7iznsea-icon",
+    "pulse-7nxszl3",
+    "pulse-7nxszl3-icon",
+    "pulse-9cv3ff0",
+    "pulse-9cv3ff0-icon",
+    "pulse-9jpzkmp",
+    "pulse-9jpzkmp-icon",
+    "pulse-a2dclst",
+    "pulse-a2dclst-icon",
+    "pulse-a8mmlrd",
+    "pulse-a8mmlrd-icon",
+    "pulse-aqt3skp",
+    "pulse-aqt3skp-icon",
+    "pulse-aslgole",
+    "pulse-aslgole-icon",
+    "pulse-awu8ii9",
+    "pulse-awu8ii9-icon",
+    "pulse-bl9d5hd",
+    "pulse-bl9d5hd-icon",
+    "pulse-bq5495e",
+    "pulse-bq5495e-icon",
+    "pulse-byb70go",
+    "pulse-byb70go-icon",
+    "pulse-bzkh3r2",
+    "pulse-bzkh3r2-icon",
+    "pulse-c53fsec",
+    "pulse-c53fsec-icon",
+    "pulse-c80oqhg",
+    "pulse-c80oqhg-icon",
+    "pulse-c8d6366",
+    "pulse-c8d6366-icon",
+    "pulse-cb0h6lu",
+    "pulse-cb0h6lu-icon",
+    "pulse-cft4n5d",
+    "pulse-cft4n5d-icon",
+    "pulse-cmd6gfr",
+    "pulse-cmd6gfr-icon",
+    "pulse-cqxmsys",
+    "pulse-cqxmsys-icon",
+    "pulse-cvy0olb",
+    "pulse-cvy0olb-icon",
+    "pulse-cwdsgs1",
+    "pulse-cwdsgs1-icon",
+    "pulse-d2605b9",
+    "pulse-d2605b9-icon",
+    "pulse-d9lma9a",
+    "pulse-d9lma9a-icon",
+    "pulse-di6uhad",
+    "pulse-di6uhad-icon",
+    "pulse-dogtusb",
+    "pulse-dogtusb-icon",
+    "pulse-e1cr545",
+    "pulse-e1cr545-icon",
+    "pulse-e823qxg",
+    "pulse-e823qxg-icon",
+    "pulse-e9iiih5",
+    "pulse-e9iiih5-icon",
+    "pulse-eojrd0y",
+    "pulse-eojrd0y-icon",
+    "pulse-fdlr2d9",
+    "pulse-fdlr2d9-icon",
+    "pulse-ff4g04t",
+    "pulse-ff4g04t-icon",
+    "pulse-fof9k1a",
+    "pulse-fof9k1a-icon",
+    "pulse-fxzvhmc",
+    "pulse-fxzvhmc-icon",
+    "pulse-fy5wc0i",
+    "pulse-fy5wc0i-icon",
+    "pulse-g4yeyhu",
+    "pulse-g4yeyhu-icon",
+    "pulse-giima12",
+    "pulse-giima12-icon",
+    "pulse-gismx12",
+    "pulse-gismx12-icon",
+    "pulse-gjk8hts",
+    "pulse-gjk8hts-icon",
+    "pulse-ha17vy6",
+    "pulse-ha17vy6-icon",
+    "pulse-hiuxcoa",
+    "pulse-hiuxcoa-icon",
+    "pulse-hkxacks",
+    "pulse-hkxacks-icon",
+    "pulse-hxv6776",
+    "pulse-hxv6776-icon",
+    "pulse-im23lyo",
+    "pulse-im23lyo-icon",
+    "pulse-j0qyins",
+    "pulse-j0qyins-icon",
+    "pulse-j2vdirm",
+    "pulse-j2vdirm-icon",
+    "pulse-j4vzoza",
+    "pulse-j4vzoza-icon",
+    "pulse-jtzt3p4",
+    "pulse-jtzt3p4-icon",
+    "pulse-jxzd4n6",
+    "pulse-jxzd4n6-icon",
+    "pulse-k8t8lqf",
+    "pulse-k8t8lqf-icon",
+    "pulse-khlrvu0",
+    "pulse-khlrvu0-icon",
+    "pulse-km628nl",
+    "pulse-km628nl-icon",
+    "pulse-ko36uc9",
+    "pulse-ko36uc9-icon",
+    "pulse-ku6xuwl",
+    "pulse-ku6xuwl-icon",
+    "pulse-kwpqxbm",
+    "pulse-kwpqxbm-icon",
+    "pulse-l7ldtzs",
+    "pulse-l7ldtzs-icon",
+    "pulse-lap56ng",
+    "pulse-lap56ng-icon",
+    "pulse-lmydbp1",
+    "pulse-lmydbp1-icon",
+    "pulse-lprgfjb",
+    "pulse-lprgfjb-icon",
+    "pulse-lsf2691",
+    "pulse-lsf2691-icon",
+    "pulse-n8m6j9b",
+    "pulse-n8m6j9b-icon",
+    "pulse-npo7hf5",
+    "pulse-npo7hf5-icon",
+    "pulse-nw1q7ye",
+    "pulse-nw1q7ye-icon",
+    "pulse-o21ebs2",
+    "pulse-o21ebs2-icon",
+    "pulse-o8j7vcs",
+    "pulse-o8j7vcs-icon",
+    "pulse-otr0oyh",
+    "pulse-otr0oyh-icon",
+    "pulse-outf0zl",
+    "pulse-outf0zl-icon",
+    "pulse-p323yw0",
+    "pulse-p323yw0-icon",
+    "pulse-p9xeez8",
+    "pulse-p9xeez8-icon",
+    "pulse-py0ldo8",
+    "pulse-py0ldo8-icon",
+    "pulse-q0mswpu",
+    "pulse-q0mswpu-icon",
+    "pulse-q4ngkk9",
+    "pulse-q4ngkk9-icon",
+    "pulse-q8hotwc",
+    "pulse-q8hotwc-icon",
+    "pulse-qj8tpbr",
+    "pulse-qj8tpbr-icon",
+    "pulse-qm2vl19",
+    "pulse-qm2vl19-icon",
+    "pulse-qw9ior5",
+    "pulse-qw9ior5-icon",
+    "pulse-qzxq9j0",
+    "pulse-qzxq9j0-icon",
+    "pulse-r2mlgfp",
+    "pulse-r2mlgfp-icon",
+    "pulse-rfg0a3k",
+    "pulse-rfg0a3k-icon",
+    "pulse-rkw99jn",
+    "pulse-rkw99jn-icon",
+    "pulse-rmnopdl",
+    "pulse-rmnopdl-icon",
+    "pulse-ru5ze2h",
+    "pulse-ru5ze2h-icon",
+    "pulse-s3ck6nu",
+    "pulse-s3ck6nu-icon",
+    "pulse-s3ztrfc",
+    "pulse-s3ztrfc-icon",
+    "pulse-s4t5lvt",
+    "pulse-s4t5lvt-icon",
+    "pulse-snh216k",
+    "pulse-snh216k-icon",
+    "pulse-spbrbuz",
+    "pulse-spbrbuz-icon",
+    "pulse-ss4tfes",
+    "pulse-ss4tfes-icon",
+    "pulse-t9wkk6v",
+    "pulse-t9wkk6v-icon",
+    "pulse-tc147gh",
+    "pulse-tc147gh-icon",
+    "pulse-tma2msa",
+    "pulse-tma2msa-icon",
+    "pulse-toascl8",
+    "pulse-toascl8-icon",
+    "pulse-tt1aeek",
+    "pulse-tt1aeek-icon",
+    "pulse-tzn6fom",
+    "pulse-tzn6fom-icon",
+    "pulse-uevpgdz",
+    "pulse-uevpgdz-icon",
+    "pulse-v1gj4z3",
+    "pulse-v1gj4z3-icon",
+    "pulse-vv8hjqs",
+    "pulse-vv8hjqs-icon",
+    "pulse-w155s5z",
+    "pulse-w155s5z-icon",
+    "pulse-wlaq820",
+    "pulse-wlaq820-icon",
+    "pulse-wturidk",
+    "pulse-wturidk-icon",
+    "pulse-wyplh0a",
+    "pulse-wyplh0a-icon",
+    "pulse-wzsv4yh",
+    "pulse-wzsv4yh-icon",
+    "pulse-x2opx7d",
+    "pulse-x2opx7d-icon",
+    "pulse-xcvq51q",
+    "pulse-xcvq51q-icon",
+    "pulse-xhb3yin",
+    "pulse-xhb3yin-icon",
+    "pulse-y28kmam",
+    "pulse-y28kmam-icon",
+    "pulse-y2zomta",
+    "pulse-y2zomta-icon",
+    "pulse-y3q99sm",
+    "pulse-y3q99sm-icon",
+    "pulse-yli9kj9",
+    "pulse-yli9kj9-icon",
+    "pulse-yrfisem",
+    "pulse-yrfisem-icon",
+    "pulse-ysjffby",
+    "pulse-ysjffby-icon",
+    "pulse-yzatpi6",
+    "pulse-yzatpi6-icon",
+    "pulse-z5ayr6p",
+    "pulse-z5ayr6p-icon",
+    "pulse-zhihy9y",
+    "pulse-zhihy9y-icon",
+    "pulse-zopd5c0",
+    "pulse-zopd5c0-icon",
+    "pulse-zpzpcmv",
+    "pulse-zpzpcmv-icon",
+    "pulse-zs2dadq",
+    "pulse-zs2dadq-icon",
+    "pulse-zvvp7vl",
+    "pulse-zvvp7vl-icon"
+  ],
+  "animation_declaration_count": 0,
+  "animation_declarations": null,
+  "display_grid_count": 3,
+  "grid_template_count": 9,
+  "repeating_linear_gradient_count": 0,
+  "data_framer_name_grid_matches": null,
+  "inline_style_attribute_count": 3460,
+  "canvas_element_count": 10
+}

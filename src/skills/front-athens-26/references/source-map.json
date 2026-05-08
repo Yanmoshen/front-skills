@@ -1,0 +1,36 @@
+{
+  "url": "https://week.wild.plus/athens-26",
+  "html_files": [
+    "evidence/source/index.html",
+    "evidence/source/athens-26.html",
+    "evidence/dom/hydrated-html.html"
+  ],
+  "css_files": [
+    "evidence/css/stylesheet-audit.json",
+    "evidence/css/inline-style-*.css"
+  ],
+  "script_files": [
+    "evidence/source/source-manifest.json",
+    "evidence/source/bundles/*.mjs",
+    "evidence/source/bundles/*.map"
+  ],
+  "font_files": [
+    "IBM Plex Mono 300/500/700",
+    "Albert Sans 500/700",
+    "Albertus Nova Light 300",
+    "Albertus Nova Regular 400",
+    "ABC Stefan Bubble Tight 700",
+    "ABC Stefan Simple 400",
+    "Inter 400/700"
+  ],
+  "asset_files": [
+    "Framer generated canvas/WebGL and image assets for vase, relief figures, tablets, columns, medallions, and page panels"
+  ],
+  "evidence_files": [
+    "subagents/01-source-code-auditor/source-code-audit-summary.md",
+    "subagents/01-source-code-auditor/css-audit.json",
+    "evidence/css/stylesheet-audit.json",
+    "evidence/dom/computed-visible-elements.json",
+    "evidence/motion/interaction-audit.json"
+  ]
+}

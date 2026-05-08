@@ -1,0 +1,4 @@
+interface:
+  display_name: Immersive 3D Learning Style
+  short_description: Dark spatial frontend style for 3D learning platforms, creative coding courses, interactive academies, and game-like education landing pages.
+  default_prompt: Use $immersive-3d-learning-style to style this frontend with the generated design language.

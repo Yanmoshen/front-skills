@@ -1,0 +1,160 @@
+{
+  "image_reference_count": 19,
+  "font_reference_count": 41,
+  "module_fetch_results": [
+    {
+      "url": "https://events.framer.com/script?v=2",
+      "file": "bundles/events-framer-script-v2.js",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 21233,
+      "sourceMappingURL_comment": "",
+      "adjacent_map_url": null,
+      "adjacent_map_status": null,
+      "map_file": null
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/dist.fpVqugOX.mjs",
+      "file": "bundles/dist.fpVqugOX.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 163538,
+      "sourceMappingURL_comment": "dist.fpVqugOX.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/dist.fpVqugOX.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/dist.fpVqugOX.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/EamD1DusE.D_hmlHY0.mjs",
+      "file": "bundles/EamD1DusE.D_hmlHY0.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 7404,
+      "sourceMappingURL_comment": "EamD1DusE.D_hmlHY0.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/EamD1DusE.D_hmlHY0.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/EamD1DusE.D_hmlHY0.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/framer.Bhx9T36c.mjs",
+      "file": "bundles/framer.Bhx9T36c.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 473641,
+      "sourceMappingURL_comment": "framer.Bhx9T36c.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/framer.Bhx9T36c.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/framer.Bhx9T36c.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs",
+      "file": "bundles/ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 1062685,
+      "sourceMappingURL_comment": "ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/j7gQwqKPH.fnmXdTd8.mjs",
+      "file": "bundles/j7gQwqKPH.fnmXdTd8.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 9982,
+      "sourceMappingURL_comment": "j7gQwqKPH.fnmXdTd8.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/j7gQwqKPH.fnmXdTd8.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/j7gQwqKPH.fnmXdTd8.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/Kw9Vzc7lX.BIeUFan0.mjs",
+      "file": "bundles/Kw9Vzc7lX.BIeUFan0.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 963,
+      "sourceMappingURL_comment": "Kw9Vzc7lX.BIeUFan0.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/Kw9Vzc7lX.BIeUFan0.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/Kw9Vzc7lX.BIeUFan0.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/motion.hr5gMct0.mjs",
+      "file": "bundles/motion.hr5gMct0.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 150776,
+      "sourceMappingURL_comment": "motion.hr5gMct0.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/motion.hr5gMct0.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/motion.hr5gMct0.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/react.h81qWWXS.mjs",
+      "file": "bundles/react.h81qWWXS.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 144672,
+      "sourceMappingURL_comment": "react.h81qWWXS.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/react.h81qWWXS.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/react.h81qWWXS.mjs.map"
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/rolldown-runtime.DwstSPKI.mjs",
+      "file": "bundles/rolldown-runtime.DwstSPKI.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 191,
+      "sourceMappingURL_comment": "",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/rolldown-runtime.DwstSPKI.mjs.map",
+      "adjacent_map_status": 403,
+      "map_file": null
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/script_main.C6n25-xu.mjs",
+      "file": "bundles/script_main.C6n25-xu.mjs",
+      "status": 200,
+      "content_type": [
+        "text/javascript"
+      ],
+      "length": 6180,
+      "sourceMappingURL_comment": "script_main.C6n25-xu.mjs.map",
+      "adjacent_map_url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/script_main.C6n25-xu.mjs.map",
+      "adjacent_map_status": 200,
+      "map_file": "bundles/script_main.C6n25-xu.mjs.map"
+    }
+  ],
+  "search_index_results": [
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/searchIndex-Jcl9R1kSHFCX.json",
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
+    },
+    {
+      "url": "https://framerusercontent.com/sites/3A3ocXmfYLErM5ZLoYmegY/searchIndex-uwfzW8uO3Xr5.json",
+      "error": "Response status code does not indicate success: 403 (Forbidden)."
+    }
+  ],
+  "external_stylesheet_links": null
+}

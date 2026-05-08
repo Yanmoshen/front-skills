@@ -1,0 +1,4 @@
+interface:
+  display_name: "Terminal Skill Marketplace Style"
+  short_description: "Terminal marketplace UI style"
+  default_prompt: "Use $terminal-skill-marketplace-style to style this frontend with the generated design language."

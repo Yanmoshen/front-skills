@@ -1,0 +1,309 @@
+{
+  "entry_url": "https://www.twinbru.com/",
+  "canonical_origin": "https://www.twinbru.com",
+  "coverage_level": "site-level",
+  "route_budget": {
+    "selected_default": "6-10",
+    "hard_cap": 12,
+    "actual_selected": 12
+  },
+  "discovery_methods": [
+    "anchors",
+    "robots sitemap",
+    "root page",
+    "seed url",
+    "sitemap.xml"
+  ],
+  "candidate_routes": [
+    {
+      "url": "https://www.twinbru.com/",
+      "source": "seed url",
+      "archetype": "home",
+      "priority": 100,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/3d-textures",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services/furniture-brands",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services/interior-concepts",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services/leisure-industry",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services/fabric-distribution",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/services/manufacturing",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/about",
+      "source": "anchor",
+      "archetype": "company",
+      "priority": 68,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/vlogs",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/contact",
+      "source": "anchor",
+      "archetype": "contact",
+      "priority": 60,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/engine",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/api",
+      "source": "anchor",
+      "archetype": "docs",
+      "priority": 76,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/partnerships",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/general-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/twinbru-app-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    },
+    {
+      "url": "https://www.twinbru.com/cookies",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "candidate",
+      "reason": "same-site public route candidate"
+    }
+  ],
+  "selected_routes": [
+    {
+      "url": "https://www.twinbru.com/",
+      "source": "seed url",
+      "archetype": "home",
+      "priority": 100,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/api",
+      "source": "anchor",
+      "archetype": "docs",
+      "priority": 76,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/about",
+      "source": "anchor",
+      "archetype": "company",
+      "priority": 68,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/contact",
+      "source": "anchor",
+      "archetype": "contact",
+      "priority": 60,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/vlogs",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "A"
+    },
+    {
+      "url": "https://www.twinbru.com/engine",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/cookies",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/services",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/3d-textures",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/partnerships",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "B"
+    },
+    {
+      "url": "https://www.twinbru.com/general-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "C"
+    },
+    {
+      "url": "https://www.twinbru.com/twinbru-app-terms",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "selected",
+      "reason": "same-site public route candidate",
+      "tier": "C"
+    }
+  ],
+  "skipped_route_classes": [
+    {
+      "url": "https://www.twinbru.com/services/furniture-brands",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "duplicate",
+      "reason": "duplicate or lower-priority route after budget"
+    },
+    {
+      "url": "https://www.twinbru.com/services/interior-concepts",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "duplicate",
+      "reason": "duplicate or lower-priority route after budget"
+    },
+    {
+      "url": "https://www.twinbru.com/services/leisure-industry",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "duplicate",
+      "reason": "duplicate or lower-priority route after budget"
+    },
+    {
+      "url": "https://www.twinbru.com/services/fabric-distribution",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "duplicate",
+      "reason": "duplicate or lower-priority route after budget"
+    },
+    {
+      "url": "https://www.twinbru.com/services/manufacturing",
+      "source": "anchor",
+      "archetype": "other",
+      "priority": 45,
+      "decision": "duplicate",
+      "reason": "duplicate or lower-priority route after budget"
+    }
+  ],
+  "stop_reason": "route budget reached",
+  "coverage_summary": "Selected 12 representative public route(s) from 17 candidate(s). Treat as site-level evidence."
+}

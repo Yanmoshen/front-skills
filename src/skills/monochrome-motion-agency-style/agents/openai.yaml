@@ -1,0 +1,4 @@
+interface:
+  display_name: Monochrome Motion Agency Style
+  short_description: Black-and-white motion-led frontend style for creative agencies, production studios, film portfolios, campaign archives, and video-first brand sites.
+  default_prompt: Use $monochrome-motion-agency-style to style this frontend with the generated design language.

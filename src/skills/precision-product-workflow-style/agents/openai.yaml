@@ -1,0 +1,4 @@
+interface:
+  display_name: "Precision Product Workflow Style"
+  short_description: "Dark product workflow and agent ops UI style"
+  default_prompt: "Use $precision-product-workflow-style to style this frontend with the generated design language."

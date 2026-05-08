@@ -1,0 +1,93 @@
+{
+  "canonical": "https://week.wild.plus/athens-26",
+  "title": "source event page",
+  "generator": "Framer 4705d03",
+  "published_comment": "Published Apr 2, 2026, 9:12 AM UTC -->",
+  "breakpoints_json": "[{\"hash\":\"3sm8ju\",\"mediaQuery\":\"(min-width: 1800px)\"},{\"hash\":\"1bygptz\",\"mediaQuery\":\"(min-width: 1400px) and (max-width: 1799.98px)\"},{\"hash\":\"7oo4go\",\"mediaQuery\":\"(min-width: 810px) and (max-width: 1399.98px)\"},{\"hash\":\"j68ufz\",\"mediaQuery\":\"(max-width: 809.98px)\"}]",
+  "appear_animations_json": "{\"whev9t\":{\"default\":{\"initial\":{\"opacity\":0.001,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":0,\"skewY\":0,\"x\":0,\"y\":0},\"animate\":{\"opacity\":1,\"rotate\":0,\"rotateX\":0,\"rotateY\":0,\"scale\":1,\"skewX\":0,\"skewY\":0,\"transition\":{\"bounce\":0.2,\"delay\":0.3,\"duration\":0.5,\"type\":\"spring\"},\"x\":0,\"y\":0}}}}",
+  "routes": [
+    {
+      "routeId": "ZZ2_vXzYt",
+      "path": "/",
+      "elements": {},
+      "pageModule": "p1cSZqq46RJAH9bzNKIy-XNLGVfiEs3uerN_es4s2RI.L1SZmzzG.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    },
+    {
+      "routeId": "Kw9Vzc7lX",
+      "path": "/athens-26",
+      "elements": {
+        "DKvMjef_W": "faq"
+      },
+      "pageModule": "ID00sVAjspjdQY3SKXl93Tkuo1ccmwZ5VH2KnKqoaKc.CsnOIvsp.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map and source map"
+    },
+    {
+      "routeId": "B4QMVzF2S",
+      "path": "/vienna-25/general",
+      "elements": {
+        "iQpHjqLTp": "full-agenda"
+      },
+      "pageModule": "JY3epohrITUFHHKAMcqq5rSLpc8IuPyjQAktdg8Dzz8.D91RNeFG.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    },
+    {
+      "routeId": "At9SbAOA0",
+      "path": "/vienna-25/preparation",
+      "elements": {
+        "BxzGnHUKt": "packing-list",
+        "LnQ5m9RpY": "weather",
+        "Nm3bQnyyT": "checklist"
+      },
+      "pageModule": "rSaoh8_3G4QFkrm8-49J7ZTkt7Aq7rcF3IUUezMMHR4.vpfsBKku.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    },
+    {
+      "routeId": "kdr9ULsrg",
+      "path": "/vienna-25/transportation",
+      "elements": {
+        "oMcn6nCgk": "weather-1",
+        "qSYkoKio6": "weather",
+        "djBRb8F6D": "weather-2",
+        "AwFX9ICQG": "arrival-instructions"
+      },
+      "pageModule": "oB3i7uxfRgQUHNgrKaFoYz0aJKDOg81Epfun8E7qS2Y.DjkRGFQw.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    },
+    {
+      "routeId": "wMrJKY9FC",
+      "path": "/vienna-25/etiquette",
+      "elements": {},
+      "pageModule": "cd7kMMalmLfBVOk6MElMtp28WsoGGrtiwsQE-q6brJM.BxpfPqFC.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    },
+    {
+      "routeId": "bM8mV6XcY",
+      "path": "/vienna-25/office",
+      "elements": {
+        "pTkr1WIdS": "office-plan",
+        "GWPe3f87D": "recycling",
+        "xlymkC1Qg": "lunch",
+        "Y75CfLZOx": "enter"
+      },
+      "pageModule": "u7DxYh1nzLpON-l6P1XieNvtqVa9cNXYlwJgsnkv3hw.Dnv_nBs9.mjs",
+      "evidence": "script_main.C6n25-xu.mjs route map"
+    }
+  ],
+  "locales": [
+    {
+      "id": "default",
+      "name": "English",
+      "code": "en",
+      "slug": "",
+      "textDirection": "ltr"
+    }
+  ],
+  "current_route": {
+    "routeId": "Kw9Vzc7lX",
+    "scroll_elements": {
+      "DKvMjef_W": "faq"
+    },
+    "path": "/athens-26"
+  }
+}

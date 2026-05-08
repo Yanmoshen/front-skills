@@ -1,0 +1,4 @@
+interface:
+  display_name: "Front Digital Fabric Twin Style"
+  short_description: "Evidence-backed frontend style folder"
+  default_prompt: "Use $front-digital-fabric-twin-style to style this frontend with the evidence-backed design language."
